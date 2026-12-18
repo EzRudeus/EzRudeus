@@ -1,27 +1,42 @@
 <div align="center">
 
-# Hey, I’m Rudy 👋
+# Rudeus · Rudy
 
-**Rudeus · Full-stack developer · Open to work**
+**Full-stack developer · Recent graduate · Open to work**
 
 [Portfolio](https://ezrudys.vercel.app/) · [Email](mailto:avixwz@gmail.com) · [X](https://x.com/EzRudeus) · [Play Circuit Snake](https://ezrudys.vercel.app/game)
 
-<a href="https://tenor.com/en-IN/view/mushoku-tensei-gif-494888212974979308"><img src="https://media1.tenor.com/m/Bt4yNSnmyOwAAAAC/mushoku-tensei.gif" width="360" alt="Mushoku Tensei GIF on Tenor"></a>
+<img src="https://media1.tenor.com/m/Bt4yNSnmyOwAAAAC/mushoku-tensei.gif" width="320" alt="Mushoku Tensei">
 
 </div>
 
-I’m a recent graduate who builds websites, Discord bots and tools for learning AI. I work solo, so if you find a bug, you’ve already reached the right department.
+I build web apps and Discord bots with TypeScript, JavaScript, React and Next.js. Lately, I’ve been exploring how small language models can run directly in the browser.
 
-## What I’m building
+## Featured projects
 
 **[How](https://github.com/EzRudeus/how)** · JavaScript  
-I wanted to understand how language models pick the next token. That turned into a study app with interactive lessons, a prompt builder and an optional AI tutor that runs in your browser.
+An interactive guide to AI and algorithms. Try a binary search walkthrough, build a prompt or ask an on-device tutor a question without an API key.
 
-**[My portfolio](https://ezrudys.vercel.app/)** · TypeScript, React, Next.js  
-A home for my projects, a music player and a little game of Snake. My favorite detail is the waveform that responds to the music. [Explore the code](https://github.com/EzRudeus/myportfolio)
+**[Portfolio](https://ezrudys.vercel.app/)** · Next.js and TypeScript · [Source](https://github.com/EzRudeus/myportfolio)  
+A collection of my work with a music player that visualizes audio in real time. There’s also a game of Snake for anyone who came here to procrastinate.
 
-## Latest commits
+## GitHub activity
 
-[How →](https://github.com/EzRudeus/how/commits/main/) · [Portfolio →](https://github.com/EzRudeus/myportfolio/commits/main/) · [All public activity →](https://github.com/EzRudeus?tab=overview#js-contribution-activity)
+<!-- activity -->
+![GitHub activity: 23 contributions on 3 days over the last year](./activity.svg)
 
-I’m open to full-stack roles and freelance projects. [Tell me what you’re working on](mailto:avixwz@gmail.com).
+Contribution totals cover the past year. Project commits count public commits indexed by GitHub outside this profile repository.
+
+### Recent commits
+
+| Date | Project | Change |
+| --- | --- | --- |
+| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Simplify the README and local setup instructions](https://github.com/EzRudeus/how/commit/3117a639a7861efdb339fcb2299d87614e754498) |
+| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Give Library a dedicated page with searchable notes, quizzes and tutor and builder links](https://github.com/EzRudeus/how/commit/562a5d28003044c9776957b53e126f21f3149cdc) |
+| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Split How into standalone tutor, prompt builder and learning pages with stateful navi…](https://github.com/EzRudeus/how/commit/c7b7062fb0c82d6db35748384b567d14fa804fdd) |
+| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Add optional on-device chat, cited study library, quizzes and downloadable developer …](https://github.com/EzRudeus/how/commit/81c15ab843bfa488f9fde36390314586bb9cc82e) |
+| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Build How Prompt Lab with prompt explanations, review prompts and interactive algorit…](https://github.com/EzRudeus/how/commit/c404117a1e0fff77ebc63257a14188beac6764a3) |
+
+<!-- /activity -->
+
+I’m available for full-stack roles and freelance projects. [Get in touch](mailto:avixwz@gmail.com).
