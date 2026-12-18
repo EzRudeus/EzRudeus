@@ -23,7 +23,7 @@ A collection of my work with a music player that visualizes audio in real time. 
 ## GitHub activity
 
 <!-- activity -->
-![GitHub activity: 24 contributions on 3 days over the last year](./activity.svg)
+![GitHub activity: 38 contributions on 3 days over the last year](./activity.svg)
 
 Contribution totals cover the past year. Project commits count public commits indexed by GitHub outside this profile repository.
 
@@ -31,11 +31,11 @@ Contribution totals cover the past year. Project commits count public commits in
 
 | Date | Project | Change |
 | --- | --- | --- |
-| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Simplify the README and local setup instructions](https://github.com/EzRudeus/how/commit/3117a639a7861efdb339fcb2299d87614e754498) |
-| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Give Library a dedicated page with searchable notes, quizzes and tutor and builder links](https://github.com/EzRudeus/how/commit/562a5d28003044c9776957b53e126f21f3149cdc) |
-| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Split How into standalone tutor, prompt builder and learning pages with stateful navi…](https://github.com/EzRudeus/how/commit/c7b7062fb0c82d6db35748384b567d14fa804fdd) |
-| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Add optional on-device chat, cited study library, quizzes and downloadable developer …](https://github.com/EzRudeus/how/commit/81c15ab843bfa488f9fde36390314586bb9cc82e) |
-| Dec 18, 2026 | [how](https://github.com/EzRudeus/how) | [Build How Prompt Lab with prompt explanations, review prompts and interactive algorit…](https://github.com/EzRudeus/how/commit/c404117a1e0fff77ebc63257a14188beac6764a3) |
+| Dec 18, 2026 | [xvo-kit](https://github.com/EzRudeus/xvo-kit) | [Initial commit](https://github.com/EzRudeus/xvo-kit/commit/5e07882e4bcd37b1312f1220035ebe86eed989d9) |
+| Dec 18, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Launch XVO Cam with QR pairing, phone lens controls and clean WebRTC output](https://github.com/EzRudeus/xvo-cam/commit/a909bc801f1b805465efef9d559933bcc71670ac) |
+| Dec 18, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Initial commit](https://github.com/EzRudeus/xvo-cam/commit/63cf85b2a808b1fb3551c2ba91acef95fc4c065e) |
+| Dec 18, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Pair a phone camera over local Wi-Fi and stream video to desktop tracking](https://github.com/EzRudeus/xvo/commit/5f23b77a6f36de49e8146b744ad3728f2d6f0a9b) |
+| Dec 18, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Track visible pose, two hands, gesture classes, facial overlap and lip shapes locally](https://github.com/EzRudeus/xvo/commit/9e6843aee647d6749f1685ed735debc0d9362afd) |
 
 <!-- /activity -->
 
