@@ -23,7 +23,7 @@ A collection of my work with a music player that visualizes audio in real time. 
 ## GitHub activity
 
 <!-- activity -->
-![GitHub activity: 39 contributions on 4 days over the last year](./activity.svg)
+![GitHub activity: 46 contributions on 4 days over the last year](./activity.svg)
 
 Contribution totals cover the past year. Project commits count public commits indexed by GitHub outside this profile repository.
 
@@ -31,11 +31,11 @@ Contribution totals cover the past year. Project commits count public commits in
 
 | Date | Project | Change |
 | --- | --- | --- |
-| Dec 18, 2026 | [xvo-kit](https://github.com/EzRudeus/xvo-kit) | [Initial commit](https://github.com/EzRudeus/xvo-kit/commit/5e07882e4bcd37b1312f1220035ebe86eed989d9) |
-| Dec 18, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Launch XVO Cam with QR pairing, phone lens controls and clean WebRTC output](https://github.com/EzRudeus/xvo-cam/commit/a909bc801f1b805465efef9d559933bcc71670ac) |
-| Dec 18, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Initial commit](https://github.com/EzRudeus/xvo-cam/commit/63cf85b2a808b1fb3551c2ba91acef95fc4c065e) |
-| Dec 18, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Pair a phone camera over local Wi-Fi and stream video to desktop tracking](https://github.com/EzRudeus/xvo/commit/5f23b77a6f36de49e8146b744ad3728f2d6f0a9b) |
-| Dec 18, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Track visible pose, two hands, gesture classes, facial overlap and lip shapes locally](https://github.com/EzRudeus/xvo/commit/9e6843aee647d6749f1685ed735debc0d9362afd) |
+| Dec 19, 2026 | [xvo-kit](https://github.com/EzRudeus/xvo-kit) | [Expand XVO Kit to 32 local tools with media editors, passport print sheets and archiv…](https://github.com/EzRudeus/xvo-kit/commit/953576eb02fbfebdcba26a2846d8f1b56ccdd46c) |
+| Dec 19, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Sync hosted studio with 1080p phone capture, rotation, direct playback and adaptive e…](https://github.com/EzRudeus/xvo/commit/2e784eb29f70de9ae0dfa12ab462edc0b4e55033) |
+| Dec 19, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Default to 1080p, follow phone rotation and adapt motion and exposure](https://github.com/EzRudeus/xvo-cam/commit/66b961af3eb2456763e5a0f6468205f67190a6a4) |
+| Dec 19, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Add smooth 720p preset and measure sent, decoded and displayed FPS plus delay](https://github.com/EzRudeus/xvo-cam/commit/f80322c15b70f9d4b3c36bb893bfbf93dc645e4d) |
+| Dec 19, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Adapt video to camera capabilities, switch quality live and send native photos](https://github.com/EzRudeus/xvo-cam/commit/3c2800f2c0c6440f7b4ccbfe09a0d3ab1778b66e) |
 
 <!-- /activity -->
 
