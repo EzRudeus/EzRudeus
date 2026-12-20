@@ -23,7 +23,7 @@ A collection of my work with a music player that visualizes audio in real time. 
 ## GitHub activity
 
 <!-- activity -->
-![GitHub activity: 46 contributions on 4 days over the last year](./activity.svg)
+![GitHub activity: 59 contributions on 5 days over the last year](./activity.svg)
 
 Contribution totals cover the past year. Project commits count public commits indexed by GitHub outside this profile repository.
 
@@ -31,11 +31,11 @@ Contribution totals cover the past year. Project commits count public commits in
 
 | Date | Project | Change |
 | --- | --- | --- |
-| Dec 19, 2026 | [xvo-kit](https://github.com/EzRudeus/xvo-kit) | [Expand XVO Kit to 32 local tools with media editors, passport print sheets and archiv…](https://github.com/EzRudeus/xvo-kit/commit/953576eb02fbfebdcba26a2846d8f1b56ccdd46c) |
-| Dec 19, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Sync hosted studio with 1080p phone capture, rotation, direct playback and adaptive e…](https://github.com/EzRudeus/xvo/commit/2e784eb29f70de9ae0dfa12ab462edc0b4e55033) |
-| Dec 19, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Default to 1080p, follow phone rotation and adapt motion and exposure](https://github.com/EzRudeus/xvo-cam/commit/66b961af3eb2456763e5a0f6468205f67190a6a4) |
-| Dec 19, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Add smooth 720p preset and measure sent, decoded and displayed FPS plus delay](https://github.com/EzRudeus/xvo-cam/commit/f80322c15b70f9d4b3c36bb893bfbf93dc645e4d) |
-| Dec 19, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Adapt video to camera capabilities, switch quality live and send native photos](https://github.com/EzRudeus/xvo-cam/commit/3c2800f2c0c6440f7b4ccbfe09a0d3ab1778b66e) |
+| Dec 20, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Recover from camera startup failures and bound pairing and exposure waits](https://github.com/EzRudeus/xvo/commit/72daf73332332c90ddb047f73e7931fbbffd04a9) |
+| Dec 20, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Recover from camera startup failures and bound pairing and exposure waits](https://github.com/EzRudeus/xvo-cam/commit/8dadb17a9a426c24a20b6469d1ca152980e1aac0) |
+| Dec 20, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Load face tracking before optional pose and hand models on slow connections](https://github.com/EzRudeus/xvo/commit/a22c254789e004cbdb3e85c2b56558a04cc455e3) |
+| Dec 20, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Start Expression Control camera immediately and recover from tracker loading failures](https://github.com/EzRudeus/xvo/commit/e2798c1e2b153787c73b3664cf04a48258ed831e) |
+| Dec 20, 2026 | [xvo-kit](https://github.com/EzRudeus/xvo-kit) | [Shorten the README and keep setup essentials](https://github.com/EzRudeus/xvo-kit/commit/93a18a4405f9b8cfb83a8e17db8f2cb5bab8b209) |
 
 <!-- /activity -->
 
