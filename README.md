@@ -34,11 +34,11 @@ Contribution totals cover the past year. Project commits count public commits in
 
 | Date | Project | Change |
 | --- | --- | --- |
+| Dec 23, 2026 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Personalize the glass navigation and replace the computer illustration with Dither Va…](https://github.com/EzRudeus/myportfolio/commit/7d56e915b49f5bfa905a12dd6b93f7c5c65dac7b) |
+| Dec 23, 2026 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Move contact and music to Home, simplify navigation and retire Circuit Snake](https://github.com/EzRudeus/myportfolio/commit/39510031b82f4c76be8b147b208e158246ad8980) |
+| Dec 23, 2026 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Add compact floating navigation and dedicated portfolio pages with light and dark themes](https://github.com/EzRudeus/myportfolio/commit/15edd3911dbf6f90958a2cf7e32939775540e608) |
 | Dec 23, 2026 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Update How project title and describe the Markdown prompt kit](https://github.com/EzRudeus/myportfolio/commit/bc66cdb4b95295504f6f0560eca27e7d6621b784) |
 | Dec 23, 2026 | [how](https://github.com/EzRudeus/how) | [Merge pull request #10 from EzRudeus/docs/prompt-comparison](https://github.com/EzRudeus/how/commit/b82bd05db47e70fad811b2b54e2334f606d60123) |
-| Dec 23, 2026 | [how](https://github.com/EzRudeus/how) | [Add the XVO-Cam resolution mismatch trial](https://github.com/EzRudeus/how/commit/5f09aefb2c0ef63500d65b1ba09bab1ada57b9a2) |
-| Dec 23, 2026 | [how](https://github.com/EzRudeus/how) | [Add a prompt comparison worksheet for camera troubleshooting](https://github.com/EzRudeus/how/commit/442f44d29f499fe486a924aed2ab1eff63df9e93) |
-| Dec 23, 2026 | [how](https://github.com/EzRudeus/how) | [Link architecture reviews from How and add a rotation vs latency check](https://github.com/EzRudeus/how/commit/cd919e3d1a364feec9c7261e192dde0b57986b31) |
 
 <!-- /activity -->
 
