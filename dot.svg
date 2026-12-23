@@ -1,28 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="156" viewBox="0 0 520 156" role="img" aria-label="Dot — In the zone. Fresh work on a project">
 <style>
-.bot{animation:float 2s ease-in-out infinite}
-.beacon{animation:pulse 2s ease-in-out infinite}
-.z{animation:drift 3s ease-out infinite}
-@keyframes float{50%{transform:translateY(-6px)}}
+.bot{animation:hover 2.6s ease-in-out infinite}
+.head{transform-origin:84px 82px;animation:tilt 3s ease-in-out infinite}
+.eyes{transform-origin:84px 56px;animation:blink 3.4s infinite}
+.right{transform-origin:107px 99px;animation:wave 3s ease-in-out infinite}
+.left{transform-origin:61px 99px;animation:swing 1.8s ease-in-out infinite}
+.light{animation:pulse 1.5s ease-in-out infinite}
+.shadow{transform-origin:84px 139px;animation:pulse 2.6s ease-in-out infinite}
+.zz{animation:drift 2.4s infinite}
+@keyframes hover{50%{transform:translateY(-8px)}}
+@keyframes breathe{50%{transform:translateY(4px)}}
+@keyframes bounce{40%{transform:translateY(-12px)}65%{transform:translateY(3px)}}
+@keyframes tilt{35%,60%{transform:rotate(6deg)}}
+@keyframes blink{0%,42%,49%,100%{transform:scaleY(1)}45%,46%{transform:scaleY(.09)}}
+@keyframes wave{0%,80%,100%{transform:rotate(0)}20%,42%,64%{transform:rotate(-107deg)}31%,53%{transform:rotate(-66deg)}}
+@keyframes cheer{50%{transform:rotate(-110deg)}}
+@keyframes yay{50%{transform:rotate(110deg)}}
+@keyframes swing{50%{transform:rotate(18deg)}}
+@keyframes tap{25%,75%{transform:rotate(-52deg)}0%,50%,100%{transform:rotate(-12deg)}}
+@keyframes scan{50%{transform:rotate(-48deg)}}
+@keyframes rest{50%{transform:rotate(9deg)}}
 @keyframes pulse{50%{opacity:.35}}
-@keyframes drift{0%{opacity:0}35%{opacity:1}100%{opacity:0;transform:translate(10px,-18px)}}
-@media(prefers-reduced-motion:reduce){.bot,.beacon,.z{animation:none}}
+@keyframes drift{0%{opacity:0}35%{opacity:1}100%{opacity:0;transform:translate(13px,-21px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
+<defs>
+<linearGradient id="shell" x2="0" y2="1"><stop stop-color="#f4fffc"/><stop offset="1" stop-color="#96b6bb"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#9affd4" stop-opacity=".17"/><stop offset="1" stop-color="#9affd4" stop-opacity="0"/></radialGradient>
+</defs>
 <rect x=".5" y=".5" width="519" height="155" rx="19" fill="#0c1515" stroke="#243736"/>
-<defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#324444"/></pattern></defs>
-<rect x="12" y="12" width="152" height="132" rx="14" fill="url(#grid)"/>
-<ellipse cx="88" cy="127" rx="32" ry="4" fill="#9affd4" opacity=".10"/>
-<g fill="#9affd4" class="bot">
-<path d="M88 48V34" stroke="#9affd4" stroke-width="3"/>
-<circle class="beacon" cx="88" cy="30" r="5"/>
-<rect x="34" y="70" width="108" height="22" rx="7" opacity=".75"/>
-<rect x="43" y="45" width="90" height="72" rx="20" fill="#102320" stroke="#9affd4" stroke-width="3"/>
-<circle cx="72" cy="60" r="3.2"/><circle cx="104" cy="60" r="3.2"/><circle cx="64" cy="67" r="3.2"/><circle cx="80" cy="67" r="3.2"/><circle cx="96" cy="67" r="3.2"/><circle cx="112" cy="67" r="3.2"/><circle cx="72" cy="88" r="3.2"/><circle cx="104" cy="88" r="3.2"/><circle cx="80" cy="95" r="3.2"/><circle cx="88" cy="95" r="3.2"/><circle cx="96" cy="95" r="3.2"/>
-<path d="M140 33v14m-7-7h14" class="beacon" stroke="currentColor" color="#9affd4" stroke-width="2"/>
+<circle cx="84" cy="78" r="78" fill="url(#halo)"/>
+<g fill="#9affd4">
+<ellipse class="shadow" cx="84" cy="139" rx="31" ry="4" opacity=".2"/>
+<g class="bot">
+<g class="left"><path d="M61 99l-14 9" stroke="#68828b" stroke-width="9"/><rect x="36" y="99" width="17" height="24" rx="8" fill="url(#shell)" transform="rotate(28 44 111)"/></g>
+<g class="right"><path d="M107 99l16 9" stroke="#68828b" stroke-width="9"/><rect x="116" y="98" width="18" height="26" rx="9" fill="url(#shell)" transform="rotate(-28 125 111)"/><circle cx="125" cy="111" r="4" fill="#28454b"/></g>
+<rect x="61" y="113" width="17" height="15" rx="7" fill="#728e98"/><rect x="90" y="113" width="17" height="15" rx="7" fill="#728e98"/>
+<rect x="58" y="81" width="52" height="40" rx="18" fill="url(#shell)"/>
+<rect x="70" y="94" width="28" height="14" rx="7" fill="#17282e"/>
+<path class="light" d="M84 105l-5-5q0-5 5-2 5-3 5 2z"/>
+<g class="head">
+<path d="M84 38V21" stroke="#99bdc0" stroke-width="4"/>
+<circle class="light" cx="84" cy="21" r="6"/>
+<rect x="34" y="46" width="100" height="23" rx="8"/>
+<rect x="41" y="29" width="86" height="57" rx="23" fill="url(#shell)"/>
+<rect x="48" y="36" width="72" height="43" rx="17" fill="#0b1a24"/>
+<g class="eyes"><rect x="63" y="48" width="8" height="15" rx="4"/><rect x="97" y="48" width="8" height="15" rx="4"/></g>
+<path d="M78 65q6 8 12 0" fill="none" stroke="#9affd4" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M59 66h6m38 0h6" stroke="#ff969a" stroke-width="3" stroke-linecap="round"/>
+</g></g>
+<path d="M140 29v14m-7-7h14M28 78v8m-4-4h8" class="light" stroke="#9affd4" stroke-width="2"/>
 </g>
 <g font-family="system-ui,sans-serif">
-<text x="186" y="40" font-size="13" font-weight="600" letter-spacing="2" fill="#9affd4">DOT / COMMIT MOOD</text>
-<text x="185" y="79" font-size="28" font-weight="700" fill="#eef9f4">In the zone</text>
-<text x="186" y="107" font-size="16" fill="#b8cbc8">Fresh work on a project</text>
-<text x="186" y="131" font-size="13" fill="#95aaa6">Based on the last hour of public commits</text>
+<text x="178" y="39" font-size="13" font-weight="600" letter-spacing="2" fill="#9affd4">DOT / COMMIT MOOD</text>
+<text x="177" y="78" font-size="28" font-weight="700" fill="#eef9f4">In the zone</text>
+<text x="178" y="106" font-size="16" fill="#b8cbc8">Fresh work on a project</text>
+<text x="178" y="130" font-size="13" fill="#95aaa6">Based on the last hour of public commits</text>
 </g></svg>
