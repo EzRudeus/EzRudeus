@@ -23,7 +23,7 @@ A collection of my work with a music player that visualizes audio in real time. 
 ## GitHub activity
 
 <!-- activity -->
-![GitHub activity: 63 contributions on 5 days over the last year](./activity.svg)
+![GitHub activity: 73 contributions on 6 days over the last year](./activity.svg)
 
 Contribution totals cover the past year. Project commits count public commits indexed by GitHub outside this profile repository.
 
@@ -31,11 +31,11 @@ Contribution totals cover the past year. Project commits count public commits in
 
 | Date | Project | Change |
 | --- | --- | --- |
+| Dec 23, 2026 | [how](https://github.com/EzRudeus/how) | [Merge pull request #1 from EzRudeus/fix/plural-llm-search](https://github.com/EzRudeus/how/commit/3e04008a6a8a52f425136512de743b4138434338) |
+| Dec 23, 2026 | [how](https://github.com/EzRudeus/how) | [Find the language models lesson when searching for LLMs or GPTs](https://github.com/EzRudeus/how/commit/cbdea3dde9231e8b7b935b17faf86b2465759955) |
+| Dec 23, 2026 | [kana-dojo](https://github.com/lingdojo/kana-dojo) | [theme: add new Bamboo Forest theme (#36151)](https://github.com/lingdojo/kana-dojo/commit/1bb06cf93a2d6e32b8d9ec13ab9aaf9a9cfb279f) |
 | Dec 20, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Merge pull request #1 from EzRudeus/dot/native-camera-quality](https://github.com/EzRudeus/xvo/commit/3f79fdb2b64c7afa1cc41ddf3f7d3ed0a652587b) |
 | Dec 20, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Prefer native detail in Highest Quality mode (#1)](https://github.com/EzRudeus/xvo-cam/commit/87332b37d5ec9b7f621e10170edac8bb67bc9ac8) |
-| Dec 20, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Reconcile native camera quality with current XVO](https://github.com/EzRudeus/xvo/commit/a29157ecc503110ab5399502a4dc96f6e3c8fb6a) |
-| Dec 20, 2026 | [xvo](https://github.com/EzRudeus/xvo) | [Recover from camera startup failures and bound pairing and exposure waits](https://github.com/EzRudeus/xvo/commit/72daf73332332c90ddb047f73e7931fbbffd04a9) |
-| Dec 20, 2026 | [xvo-cam](https://github.com/EzRudeus/xvo-cam) | [Recover from camera startup failures and bound pairing and exposure waits](https://github.com/EzRudeus/xvo-cam/commit/8dadb17a9a426c24a20b6469d1ca152980e1aac0) |
 
 <!-- /activity -->
 
