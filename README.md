@@ -4,7 +4,7 @@
 
 **Full-stack developer · Recent graduate · Open to work**
 
-[Portfolio](https://ezrudys.vercel.app/) · [Email](mailto:avixwz@gmail.com) · [X](https://x.com/EzRudeus) · [Play Circuit Snake](https://ezrudys.vercel.app/game)
+[Portfolio](https://ezrudys.vercel.app/) · [Email](mailto:avixwz@gmail.com) · [X](https://x.com/EzRudeus) · [Projects](https://ezrudys.vercel.app/projects)
 
 <img src="https://media1.tenor.com/m/Bt4yNSnmyOwAAAAC/mushoku-tensei.gif" width="320" alt="Mushoku Tensei">
 
@@ -21,7 +21,7 @@ I build web apps and Discord bots with TypeScript, JavaScript, React and Next.js
 A collection of prompts and checklists for exploring a codebase, tracing bugs and comparing how well different prompts work.
 
 **[Portfolio](https://ezrudys.vercel.app/)** · Next.js and TypeScript · [Source](https://github.com/EzRudeus/myportfolio)  
-A collection of my work with a music player that visualizes audio in real time. There’s also a game of Snake for anyone who came here to procrastinate.
+My latest projects, contact details and a music player with a live waveform.
 
 ## GitHub activity
 
