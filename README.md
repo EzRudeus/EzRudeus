@@ -8,7 +8,6 @@
 
 <img src="https://media1.tenor.com/m/Bt4yNSnmyOwAAAAC/mushoku-tensei.gif" width="320" alt="Mushoku Tensei">
 
-<p><img src="./dot.svg" width="520" alt="Dot, an animated robot showing recent public commit activity"></p>
 
 </div>
 
