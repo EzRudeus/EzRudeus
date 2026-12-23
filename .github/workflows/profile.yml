@@ -1,11 +1,11 @@
 name: Refresh profile
 on:
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '8,23,38,53 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['refresh.mjs', '.github/workflows/profile.yml']
+    paths: ['refresh.mjs', 'dot.mjs', '.github/workflows/profile.yml']
 permissions:
   contents: write
 concurrency:
@@ -26,7 +26,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Publish changes
         run: |
-          git add README.md activity.svg
+          git add README.md activity.svg dot.svg
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

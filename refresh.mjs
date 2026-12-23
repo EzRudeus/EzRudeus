@@ -1,3 +1,4 @@
+import {mood,render} from './dot.mjs';
 import {readFile,writeFile} from 'node:fs/promises';
 
 const user='EzRudeus';
@@ -65,3 +66,4 @@ const block=['<!-- activity -->','![GitHub activity: '+total+' contributions on 
 if(!readme.includes('<!-- /activity -->'))throw Error('Missing activity markers');
 await writeFile('activity.svg',svg);
 await writeFile('README.md',readme.replace(/<!-- activity -->[\s\S]*?<!-- \/activity -->/,()=>block));
+await writeFile('dot.svg',render(mood(results.items)));
