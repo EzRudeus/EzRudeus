@@ -9,7 +9,9 @@
 <img src="https://media1.tenor.com/m/Bt4yNSnmyOwAAAAC/mushoku-tensei.gif" width="320" alt="Mushoku Tensei">
 
 
+
 </div>
+
 
 I build web apps and Discord bots with TypeScript, JavaScript, React and Next.js. Lately, I’ve been exploring how small language models can run directly in the browser.
 
