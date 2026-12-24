@@ -24,7 +24,7 @@ I’m Rudy, a recent graduate. I spend most of my time contributing to open-sour
 ## GitHub activity
 
 <!-- activity -->
-![GitHub activity: 87 contributions on 6 days over the last year](./activity.svg)
+![GitHub activity: 94 contributions on 6 days over the last year](./activity.svg)
 
 Project commits exclude updates to this profile.
 
@@ -32,11 +32,11 @@ Project commits exclude updates to this profile.
 
 | Date | Project | Change |
 | --- | --- | --- |
+| Dec 24 | [marked](https://github.com/markedjs/marked) | [docs(demo): compare parser inputs separately to avoid stale pr…](https://github.com/markedjs/marked/commit/4620b01d8a4f8a48ada6a0cb020686c1fe7f9739) |
 | Dec 23 | [how](https://github.com/EzRudeus/how) | [Merge pull request #10 from EzRudeus/docs/prompt-comparison](https://github.com/EzRudeus/how/commit/b82bd05db47e70fad811b2b54e2334f606d60123) |
 | Dec 23 | [how](https://github.com/EzRudeus/how) | [Add the XVO-Cam resolution mismatch trial](https://github.com/EzRudeus/how/commit/5f09aefb2c0ef63500d65b1ba09bab1ada57b9a2) |
 | Dec 23 | [how](https://github.com/EzRudeus/how) | [Add a prompt comparison worksheet for camera troubleshooting](https://github.com/EzRudeus/how/commit/442f44d29f499fe486a924aed2ab1eff63df9e93) |
 | Dec 23 | [how](https://github.com/EzRudeus/how) | [Link architecture reviews from How and add a rotation vs laten…](https://github.com/EzRudeus/how/commit/cd919e3d1a364feec9c7261e192dde0b57986b31) |
-| Dec 23 | [how](https://github.com/EzRudeus/how) | [Merge pull request #9 from yoerwindev/main](https://github.com/EzRudeus/how/commit/82d12aa7c9baba0861ddacef9c5e0f36bc3fd33b) |
 
 <!-- /activity -->
 
