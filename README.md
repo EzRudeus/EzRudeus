@@ -24,7 +24,7 @@ I’m Rudy, a recent graduate. I spend most of my time contributing to open-sour
 ## GitHub activity
 
 <!-- activity -->
-![GitHub activity: 118 contributions on 7 days over the last year](./activity.svg)
+![GitHub activity: 87 contributions on 6 days over the last year](./activity.svg)
 
 Project commits exclude updates to this profile.
 
@@ -32,11 +32,11 @@ Project commits exclude updates to this profile.
 
 | Date | Project | Change |
 | --- | --- | --- |
-| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Start with the Game of Thrones remix and add Lose My Mind to t…](https://github.com/EzRudeus/myportfolio/commit/52f74096a19c813ac691c3a918ebf631acb15e68) |
-| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Keep active navigation fill within the selected link’s rounded…](https://github.com/EzRudeus/myportfolio/commit/663a374b9479d01206e47b114527ad9934ef30fc) |
-| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Default to light sessions, refresh intro and restore desktop h…](https://github.com/EzRudeus/myportfolio/commit/ce4b3eafb2066a628f51fc7ef487d7ac8e72ac56) |
-| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Keep Dither Valley moving on desktop and switch lighting insta…](https://github.com/EzRudeus/myportfolio/commit/fb8efddf1747c2328aacd66739c3478796bb88ff) |
-| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Remove command search and align the valley and activity strip …](https://github.com/EzRudeus/myportfolio/commit/faf2ec79e3100d89a27bae634c9798bbe25f0351) |
+| Dec 23 | [how](https://github.com/EzRudeus/how) | [Merge pull request #10 from EzRudeus/docs/prompt-comparison](https://github.com/EzRudeus/how/commit/b82bd05db47e70fad811b2b54e2334f606d60123) |
+| Dec 23 | [how](https://github.com/EzRudeus/how) | [Add the XVO-Cam resolution mismatch trial](https://github.com/EzRudeus/how/commit/5f09aefb2c0ef63500d65b1ba09bab1ada57b9a2) |
+| Dec 23 | [how](https://github.com/EzRudeus/how) | [Add a prompt comparison worksheet for camera troubleshooting](https://github.com/EzRudeus/how/commit/442f44d29f499fe486a924aed2ab1eff63df9e93) |
+| Dec 23 | [how](https://github.com/EzRudeus/how) | [Link architecture reviews from How and add a rotation vs laten…](https://github.com/EzRudeus/how/commit/cd919e3d1a364feec9c7261e192dde0b57986b31) |
+| Dec 23 | [how](https://github.com/EzRudeus/how) | [Merge pull request #9 from yoerwindev/main](https://github.com/EzRudeus/how/commit/82d12aa7c9baba0861ddacef9c5e0f36bc3fd33b) |
 
 <!-- /activity -->
 
