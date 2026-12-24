@@ -26,7 +26,7 @@ My latest projects, contact details and a music player with a live waveform.
 ## GitHub activity
 
 <!-- activity -->
-![GitHub activity: 90 contributions on 6 days over the last year](./activity.svg)
+![GitHub activity: 106 contributions on 7 days over the last year](./activity.svg)
 
 Contribution totals cover the past year. Project commits count public commits indexed by GitHub outside this profile repository.
 
