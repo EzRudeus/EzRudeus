@@ -1,4 +1,3 @@
-import {mood,render} from './dot.mjs';
 import {readFile,writeFile} from 'node:fs/promises';
 
 const user='EzRudeus';
@@ -26,7 +25,7 @@ async function calendar(){
 }
 const [days,profile,results]=await Promise.all([
   calendar(),api('users/'+user),
-  api('search/commits?q='+encodeURIComponent('author:'+user+' is:public -repo:'+user+'/'+user)+'&sort=committer-date&order=desc&per_page=5')
+  api('search/commits?q='+encodeURIComponent('author:'+user+' is:public -repo:'+user+'/'+user)+'&sort=committer-date&order=desc&per_page=25')
 ]);
 if(days.length<360||days.some(d=>!Number.isInteger(d.contributionCount))||results.incomplete_results||!results.items.length)throw Error('Incomplete GitHub response');
 const total=days.reduce((sum,d)=>sum+d.contributionCount,0);
@@ -54,16 +53,18 @@ colors.forEach((color,i)=>{svg+='<rect x="'+(681+i*15)+'" y="238" width="12" hei
 text(764,249,'More');
 svg+='</g></svg>\n';
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replace(/[\\|\x60*_[\]~]/g,'\\$&');
-const rows=results.items.map(item=>{
+// Omit retired features from the feed without changing contribution totals.
+const rows=results.items.filter(item =>
+  !/\bsnake\b|circuit[- ]radio|\/game\b/i.test(item.commit.message.split(/\r?\n/)[0])
+).slice(0,5).map(item=>{
   const repo=item.repository;
   const msg=item.commit.message.split(/\r?\n/)[0].trim();
-  const title=escape(msg.length>88?msg.slice(0,85)+'…':msg);
-  const when=dateFormat(item.commit.committer.date,{month:'short',day:'numeric',year:'numeric'});
+  const title=escape(msg.length>65?msg.slice(0,62)+'…':msg);
+  const when=dateFormat(item.commit.committer.date,{month:'short',day:'numeric'});
   return '| '+when+' | ['+escape(repo.name)+']('+repo.html_url+') | ['+title+']('+item.html_url+') |';
 });
 const readme=await readFile('README.md','utf8');
-const block=['<!-- activity -->','![GitHub activity: '+total+' contributions on '+active+' days over the last year](./activity.svg)','','Contribution totals cover the past year. Project commits count public commits indexed by GitHub outside this profile repository.','','### Recent commits','','| Date | Project | Change |','| --- | --- | --- |',...rows,'','<!-- /activity -->'].join('\n');
+const block=['<!-- activity -->','![GitHub activity: '+total+' contributions on '+active+' days over the last year](./activity.svg)','','Project commits exclude updates to this profile.','','### Recent commits','','| Date | Project | Change |','| --- | --- | --- |',...rows,'','<!-- /activity -->'].join('\n');
 if(!readme.includes('<!-- /activity -->'))throw Error('Missing activity markers');
 await writeFile('activity.svg',svg);
 await writeFile('README.md',readme.replace(/<!-- activity -->[\s\S]*?<!-- \/activity -->/,()=>block));
-await writeFile('dot.svg',render(mood(results.items)));

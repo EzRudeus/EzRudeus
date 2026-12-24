@@ -2,44 +2,42 @@
 
 # Rudeus · Rudy
 
-**Full-stack developer · Recent graduate · Open to work**
+**Full-stack developer · Open-source contributor · Open to work**
 
-[Portfolio](https://ezrudys.vercel.app/) · [Email](mailto:avixwz@gmail.com) · [X](https://x.com/EzRudeus) · [Projects](https://ezrudys.vercel.app/projects)
+[Portfolio](https://ezrudys.vercel.app/) · [Projects](https://ezrudys.vercel.app/projects) · [Email](mailto:avixwz@gmail.com) · [X](https://x.com/EzRudeus)
 
-<img src="https://media1.tenor.com/m/Bt4yNSnmyOwAAAAC/mushoku-tensei.gif" width="320" alt="Mushoku Tensei">
-
-
+<p><img src="https://media1.tenor.com/m/Bt4yNSnmyOwAAAAC/mushoku-tensei.gif" width="320" alt="Mushoku Tensei"></p>
 
 </div>
 
-
-I build web apps and Discord bots with TypeScript, JavaScript, React and Next.js. Lately, I’ve been exploring how small language models can run directly in the browser.
+I’m Rudy, a recent graduate. I spend most of my time contributing to open-source projects and building my own kits and tools. I work with TypeScript, React and Next.js, and I build Discord bots in JavaScript.
 
 ## Featured projects
 
-**[How — Prompt Toolkit](https://github.com/EzRudeus/how)** · Markdown
-A collection of prompts and checklists for exploring a codebase, tracing bugs and comparing how well different prompts work.
-
-**[Portfolio](https://ezrudys.vercel.app/)** · Next.js and TypeScript · [Source](https://github.com/EzRudeus/myportfolio)  
-My latest projects, contact details and a music player with a live waveform.
+| Project | What it does |
+| :--- | :--- |
+| [XVO Kit](https://github.com/EzRudeus/xvo-kit) | A collection of browser tools for photos, videos and files. |
+| [XVO Cam](https://github.com/EzRudeus/xvo-cam) | Streams a phone camera to a desktop browser over WebRTC. |
+| [How](https://github.com/EzRudeus/how) | Markdown prompts and checklists for exploring codebases and tracking down bugs. |
+| [Portfolio](https://github.com/EzRudeus/myportfolio) | My personal site with an interactive valley and a music player that visualizes audio. |
 
 ## GitHub activity
 
 <!-- activity -->
-![GitHub activity: 106 contributions on 7 days over the last year](./activity.svg)
+![GitHub activity: 117 contributions on 7 days over the last year](./activity.svg)
 
-Contribution totals cover the past year. Project commits count public commits indexed by GitHub outside this profile repository.
+Project commits exclude updates to this profile.
 
 ### Recent commits
 
 | Date | Project | Change |
 | --- | --- | --- |
-| Dec 23, 2026 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Personalize the glass navigation and replace the computer illustration with Dither Va…](https://github.com/EzRudeus/myportfolio/commit/7d56e915b49f5bfa905a12dd6b93f7c5c65dac7b) |
-| Dec 23, 2026 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Move contact and music to Home, simplify navigation and retire Circuit Snake](https://github.com/EzRudeus/myportfolio/commit/39510031b82f4c76be8b147b208e158246ad8980) |
-| Dec 23, 2026 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Add compact floating navigation and dedicated portfolio pages with light and dark themes](https://github.com/EzRudeus/myportfolio/commit/15edd3911dbf6f90958a2cf7e32939775540e608) |
-| Dec 23, 2026 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Update How project title and describe the Markdown prompt kit](https://github.com/EzRudeus/myportfolio/commit/bc66cdb4b95295504f6f0560eca27e7d6621b784) |
-| Dec 23, 2026 | [how](https://github.com/EzRudeus/how) | [Merge pull request #10 from EzRudeus/docs/prompt-comparison](https://github.com/EzRudeus/how/commit/b82bd05db47e70fad811b2b54e2334f606d60123) |
+| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Start with the Game of Thrones remix and add Lose My Mind to t…](https://github.com/EzRudeus/myportfolio/commit/52f74096a19c813ac691c3a918ebf631acb15e68) |
+| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Keep active navigation fill within the selected link’s rounded…](https://github.com/EzRudeus/myportfolio/commit/663a374b9479d01206e47b114527ad9934ef30fc) |
+| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Default to light sessions, refresh intro and restore desktop h…](https://github.com/EzRudeus/myportfolio/commit/ce4b3eafb2066a628f51fc7ef487d7ac8e72ac56) |
+| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Keep Dither Valley moving on desktop and switch lighting insta…](https://github.com/EzRudeus/myportfolio/commit/fb8efddf1747c2328aacd66739c3478796bb88ff) |
+| Dec 24 | [myportfolio](https://github.com/EzRudeus/myportfolio) | [Remove command search and align the valley and activity strip …](https://github.com/EzRudeus/myportfolio/commit/faf2ec79e3100d89a27bae634c9798bbe25f0351) |
 
 <!-- /activity -->
 
-I’m available for full-stack roles and freelance projects. [Get in touch](mailto:avixwz@gmail.com).
+**Looking for a developer?** I’m available for full-time roles and freelance work. [Email me](mailto:avixwz@gmail.com).
