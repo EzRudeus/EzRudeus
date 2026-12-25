@@ -24,7 +24,7 @@ I’m Rudy, a recent graduate. I spend most of my time contributing to open-sour
 ## GitHub activity
 
 <!-- activity -->
-![GitHub activity: 85 contributions on 7 days over the last year](./activity.svg)
+![GitHub activity: 86 contributions on 7 days over the last year](./activity.svg)
 
 Project commits exclude updates to this profile.
 
@@ -32,11 +32,11 @@ Project commits exclude updates to this profile.
 
 | Date | Project | Change |
 | --- | --- | --- |
+| Dec 25 | [how](https://github.com/EzRudeus/how) | [feat: unify prompt, development and contribution workflows in …](https://github.com/EzRudeus/how/commit/c04a499e6196c7555b1543893f37d78d0bde111f) |
 | Dec 25 | [marked](https://github.com/markedjs/marked) | [docs(demo): avoid reusing a previous release in the legacy bun…](https://github.com/markedjs/marked/commit/59f801ed6b8ed7c7313cbc38832c07a5263768a1) |
 | Dec 25 | [marked](https://github.com/markedjs/marked) | [docs(demo): wait for the sample before starting the first pars…](https://github.com/markedjs/marked/commit/87ffd43f999e802abf1727e30a1cd2febe2c4d7b) |
 | Dec 25 | [marked](https://github.com/markedjs/marked) | [docs: preserve binary assets in the documentation build (#4532)](https://github.com/markedjs/marked/commit/1c6871e208b1d3cb2b5ae22cc9f33e3ec5809e5c) |
 | Dec 24 | [marked](https://github.com/markedjs/marked) | [docs(demo): compare parser inputs separately to avoid stale pr…](https://github.com/markedjs/marked/commit/4620b01d8a4f8a48ada6a0cb020686c1fe7f9739) |
-| Dec 23 | [how](https://github.com/EzRudeus/how) | [Merge pull request #10 from EzRudeus/docs/prompt-comparison](https://github.com/EzRudeus/how/commit/b82bd05db47e70fad811b2b54e2334f606d60123) |
 
 <!-- /activity -->
 
