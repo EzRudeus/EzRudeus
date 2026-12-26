@@ -389,6 +389,7 @@
 <rect x="806" y="165" width="12" height="12" rx="3" fill="#a8ffda"/>
 <rect x="806" y="180" width="12" height="12" rx="3" fill="#a8ffda"/>
 <rect x="806" y="195" width="12" height="12" rx="3" fill="#a8ffda"/>
+<rect x="806" y="210" width="12" height="12" rx="3" fill="#20312f"/>
 <text x="26" y="249" >Last 12 months</text>
 <text x="638" y="249" >Less</text>
 <rect x="681" y="238" width="12" height="12" rx="3" fill="#20312f"/><rect x="696" y="238" width="12" height="12" rx="3" fill="#286b57"/><rect x="711" y="238" width="12" height="12" rx="3" fill="#37a37a"/><rect x="726" y="238" width="12" height="12" rx="3" fill="#65d9a5"/><rect x="741" y="238" width="12" height="12" rx="3" fill="#a8ffda"/><text x="764" y="249" >More</text>
