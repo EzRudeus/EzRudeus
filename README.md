@@ -12,59 +12,44 @@
 
 </div>
 
-<br>
+<!-- activity -->
 
-I’m **Rudy**, a recent graduate and open-source contributor. I build web apps with **TypeScript, React and Next.js**, and Discord bots with **JavaScript**.
-
-I like building tools for everyday tasks, from turning a phone into a webcam to editing files in the browser.
-
-<br>
+<a href="https://ezrudys.vercel.app/"><img src="./cards/intro.svg?v=bf60c3b88d" alt="Hi, I’m Rudy. · Open to work · Recent graduate building tools with TypeScript and React." width="100%"></a>
 
 ## Featured projects
 
-| Project | What it does |
-| :--- | :--- |
-| [XVO Kit](https://github.com/EzRudeus/xvo-kit) | A collection of browser tools for photos, videos and files. |
-| [XVO Cam](https://github.com/EzRudeus/xvo-cam) | Streams a phone camera to a desktop browser over WebRTC. |
-| [How](https://github.com/EzRudeus/how) | Markdown prompts and checklists for exploring codebases and tracking down bugs. |
-| [Portfolio](https://github.com/EzRudeus/myportfolio) | My personal site with an interactive valley and a music player that visualizes audio. |
+<a href="https://xvo-kit.vercel.app/"><img src="./cards/kit.svg?v=68c4ff0f83" alt="XVO Kit · Browser tools · Edit photos, video and PDFs without uploading your files." width="100%"></a>
 
-<br>
+<a href="https://github.com/EzRudeus/xvo-cam"><img src="./cards/cam.svg?v=05395890c9" alt="XVO Cam · WebRTC · Use a phone as a live camera in your desktop browser." width="100%"></a>
+
+<a href="https://github.com/EzRudeus/how"><img src="./cards/how.svg?v=697b0d3818" alt="How · Markdown · Prompts and checklists for reading code and finding bugs." width="100%"></a>
+
+<a href="https://ezrudys.vercel.app/"><img src="./cards/portfolio.svg?v=0ae82f69c1" alt="Portfolio · Next.js · Explore a pixel valley and play music with a live waveform." width="100%"></a>
 
 ## GitHub activity
 
-<!-- activity -->
-
-![GitHub activity: 87 contributions on 8 days over the last year](./activity.svg)
-
-<br>
+![GitHub activity: 88 contributions on 8 days over the last year](./activity.svg)
 
 ### Recent pull requests
 
-| Status | Repository | Pull request |
-| --- | --- | --- |
-| Closed | lingdojo/kana-dojo | [content: add new japanese proverb](https://github.com/lingdojo/kana-dojo/pull/36251) |
-| Closed | lingdojo/kana-dojo | [content: add new japan fact](https://github.com/lingdojo/kana-dojo/pull/36252) |
-| Closed | lingdojo/kana-dojo | [content: add new grammar point](https://github.com/lingdojo/kana-dojo/pull/36253) |
+<a href="https://github.com/lingdojo/kana-dojo/pull/36251"><img src="./cards/pr-0.svg?v=0b6ee4a4f7" alt="lingdojo/kana-dojo #36251 · Closed · content: add new japanese proverb" width="100%"></a>
 
-<br>
+<a href="https://github.com/lingdojo/kana-dojo/pull/36252"><img src="./cards/pr-1.svg?v=8ce1f4bd46" alt="lingdojo/kana-dojo #36252 · Closed · content: add new japan fact" width="100%"></a>
+
+<a href="https://github.com/lingdojo/kana-dojo/pull/36253"><img src="./cards/pr-2.svg?v=e65cd9e259" alt="lingdojo/kana-dojo #36253 · Closed · content: add new grammar point" width="100%"></a>
 
 ### Recent commits
 
-| Date | Project | Change |
-| --- | --- | --- |
-| Dec 25 | [how](https://github.com/EzRudeus/how) | [feat: unify prompt, development and contribution workflows in …](https://github.com/EzRudeus/how/commit/c04a499e6196c7555b1543893f37d78d0bde111f) |
-| Dec 25 | [marked](https://github.com/markedjs/marked) | [docs(demo): avoid reusing a previous release in the legacy bun…](https://github.com/markedjs/marked/commit/59f801ed6b8ed7c7313cbc38832c07a5263768a1) |
-| Dec 25 | [marked](https://github.com/markedjs/marked) | [docs(demo): wait for the sample before starting the first pars…](https://github.com/markedjs/marked/commit/87ffd43f999e802abf1727e30a1cd2febe2c4d7b) |
-| Dec 25 | [marked](https://github.com/markedjs/marked) | [docs: preserve binary assets in the documentation build (#4532)](https://github.com/markedjs/marked/commit/1c6871e208b1d3cb2b5ae22cc9f33e3ec5809e5c) |
-| Dec 24 | [marked](https://github.com/markedjs/marked) | [docs(demo): compare parser inputs separately to avoid stale pr…](https://github.com/markedjs/marked/commit/4620b01d8a4f8a48ada6a0cb020686c1fe7f9739) |
+<a href="https://github.com/EzRudeus/how/commit/c04a499e6196c7555b1543893f37d78d0bde111f"><img src="./cards/commit-0.svg?v=1ec715e112" alt="how · Dec 25 · c04a499 · feat: unify prompt, development and contribution workflows in Overlord" width="100%"></a>
 
-<sub>Updated automatically from public GitHub activity. Project commits exclude profile updates.</sub>
+<a href="https://github.com/markedjs/marked/commit/59f801ed6b8ed7c7313cbc38832c07a5263768a1"><img src="./cards/commit-1.svg?v=1d89bd0e3d" alt="marked · Dec 25 · 59f801e · docs(demo): avoid reusing a previous release in the legacy bundle loader (#4534)" width="100%"></a>
+
+<a href="https://github.com/markedjs/marked/commit/87ffd43f999e802abf1727e30a1cd2febe2c4d7b"><img src="./cards/commit-2.svg?v=7e4392fcd8" alt="marked · Dec 25 · 87ffd43 · docs(demo): wait for the sample before starting the first parse (#4533)" width="100%"></a>
+
+<a href="https://github.com/markedjs/marked/commit/1c6871e208b1d3cb2b5ae22cc9f33e3ec5809e5c"><img src="./cards/commit-3.svg?v=50fcf74c7c" alt="marked · Dec 25 · 1c6871e · docs: preserve binary assets in the documentation build (#4532)" width="100%"></a>
+
+<a href="https://github.com/markedjs/marked/commit/4620b01d8a4f8a48ada6a0cb020686c1fe7f9739"><img src="./cards/commit-4.svg?v=5ff7fe853a" alt="marked · Dec 24 · 4620b01 · docs(demo): compare parser inputs separately to avoid stale previews (#4528)" width="100%"></a>
+
+<a href="mailto:avixwz@gmail.com"><img src="./cards/contact.svg?v=ad65390164" alt="Get in touch · avixwz@gmail.com · Available for full-time roles and freelance projects." width="100%"></a>
 
 <!-- /activity -->
-
-<br>
-
-## Get in touch
-
-I’m open to **full-time roles** and **freelance projects**. [Email me](mailto:avixwz@gmail.com) or [find me on X](https://x.com/EzRudeus).

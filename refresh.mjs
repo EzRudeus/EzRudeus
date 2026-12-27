@@ -1,3 +1,4 @@
+import { colors as accents, dither, featured, writeCard } from './cards.mjs';
 import {readFile,writeFile} from 'node:fs/promises';
 
 const user='EzRudeus';
@@ -38,8 +39,10 @@ const labels=[['Contributions',total],['Active days',active],['Public repos',pro
 let svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 268" width="840" role="img" aria-label="GitHub activity"><rect width="840" height="268" rx="16" fill="#0c1515"/><g font-family="monospace" fill="#b8cbc8" font-size="14">\n';
 function text(x,y,t,style=''){svg+='<text x="'+x+'" y="'+y+'" '+style+'>'+t+'</text>\n'}
 labels.forEach(([title,value],i)=>{
+  const ink = [accents.mint, accents.gold, accents.lilac, accents.sky][i];
+  svg += '<path transform="translate('+(149+205*i)+' 45) scale(.43) translate(-730 0)" fill="'+ink+'" opacity=".45" d="'+dither(65)+'"/>';
   text(26+205*i,36,title);
-  text(26+205*i,71,value,'fill="#a8ffda" font-size="28" font-weight="bold"');
+  text(26+205*i,71,value,'fill="'+ink+'" font-size="28" font-weight="bold"');
 });
 let last=-90;
 days.forEach(({date,contributionCount:n},i)=>{
@@ -53,31 +56,34 @@ text(638,249,'Less');
 colors.forEach((color,i)=>{svg+='<rect x="'+(681+i*15)+'" y="238" width="12" height="12" rx="3" fill="'+color+'"/>'});
 text(764,249,'More');
 svg+='</g></svg>\n';
-const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replace(/[\\|\x60*_[\]~]/g,'\\$&');
-const rows=results.items.slice(0,5).map(item=>{
-  const repo=item.repository;
-  const msg=item.commit.message.split(/\r?\n/)[0].trim();
-  const title=escape(msg.length>65?msg.slice(0,62)+'…':msg);
+const intro = await writeCard({
+  id:'intro', kind:'intro', color:'mint', heading:'Hi, I’m Rudy.', badge:'Open to work',
+  detail:'Recent graduate building tools with TypeScript and React.',
+  url:'https://ezrudys.vercel.app/',
+});
+const projects = await Promise.all(featured.map(writeCard));
+const reviews = await Promise.all(pulls.items.map((pr,i)=>{
+  const project=pr.repository_url.split('/').slice(-2).join('/');
+  const badge=pr.pull_request.merged_at?'Merged':pr.state==='open'?'Open':'Closed';
+  const color={Merged:'lilac',Open:'mint',Closed:'rose'}[badge];
+  return writeCard({id:'pr-'+i,kind:'pull',color,heading:project+' #'+pr.number,
+    detail:pr.title,badge,url:pr.html_url});
+}));
+const commits = await Promise.all(results.items.slice(0,5).map((item,i)=>{
   const when=dateFormat(item.commit.committer.date,{month:'short',day:'numeric'});
-  return '| '+when+' | ['+escape(repo.name)+']('+repo.html_url+') | ['+title+']('+item.html_url+') |';
+  return writeCard({id:'commit-'+i,kind:'commit',color:'sky',heading:item.repository.name,
+    badge:when+' · '+item.sha.slice(0,7),detail:item.commit.message.split(/\r?\n/)[0],url:item.html_url});
+}));
+const contact = await writeCard({
+  id:'contact',kind:'mail',color:'gold',heading:'Get in touch',badge:'avixwz@gmail.com',
+  detail:'Available for full-time roles and freelance projects.',url:'mailto:avixwz@gmail.com',
 });
 const readme=await readFile('README.md','utf8');
-const reviews=pulls.items.map(pr=>{
-  const project=pr.repository_url.split('/').slice(-2).join('/');
-  const state=pr.pull_request.merged_at?'Merged':pr.state==='open'?'Open':'Closed';
-  const title=pr.title.length>64?pr.title.slice(0,61)+'…':pr.title;
-  return '| '+state+' | '+escape(project)+' | ['+escape(title)+']('+pr.html_url+') |';
-});
 const block=[
-  '<!-- activity -->','',
+  '<!-- activity -->',intro,'## Featured projects',...projects,'## GitHub activity',
   '![GitHub activity: '+total+' contributions on '+active+' days over the last year](./activity.svg)',
-  '', '<br>', '', '### Recent pull requests', '',
-  '| Status | Repository | Pull request |','| --- | --- | --- |',...reviews,
-  '', '<br>', '', '### Recent commits', '',
-  '| Date | Project | Change |','| --- | --- | --- |',...rows,
-  '', '<sub>Updated automatically from public GitHub activity. Project commits exclude profile updates.</sub>',
-  '', '<!-- /activity -->'
-].join('\n');
+  '### Recent pull requests',...reviews,'### Recent commits',...commits,contact,'<!-- /activity -->'
+].join('\n\n');
 if(!/<!-- activity -->[\s\S]*?<!-- \/activity -->/.test(readme))throw Error('Missing activity markers');
 await writeFile('activity.svg',svg);
 await writeFile('README.md',readme.replace(/<!-- activity -->[\s\S]*?<!-- \/activity -->/,()=>block));
