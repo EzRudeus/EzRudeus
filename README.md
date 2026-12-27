@@ -28,7 +28,7 @@
 
 ## GitHub activity
 
-![GitHub activity: 89 contributions on 8 days over the last year](./activity.svg)
+![GitHub activity: 95 contributions on 8 days over the last year](./activity.svg)
 
 ### Recent pull requests
 
@@ -40,15 +40,15 @@
 
 ### Recent commits
 
-<a href="https://github.com/EzRudeus/xvo-cam/commit/0978f4d79ea3448d37fb3173c6e098f7dcce254f"><img src="./cards/commit-0.svg?v=fd1787627b" alt="xvo-cam · Dec 27 · 0978f4d · Improve React camera studio with preview grid, framing reset and clearer pairing" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-cam/commit/5f1d643e6787cd1d8f0e78e54e80eecf5806330c"><img src="./cards/commit-0.svg?v=f2a2cf84bf" alt="xvo-cam · Dec 27 · 5f1d643 · Explain local media handling and add Terms &amp; Privacy for desktop and phone" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/how/commit/c04a499e6196c7555b1543893f37d78d0bde111f"><img src="./cards/commit-1.svg?v=1ec715e112" alt="how · Dec 25 · c04a499 · feat: unify prompt, development and contribution workflows in Overlord" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-cam/commit/d369854b48ba555080bac771b8426ea92409d60c"><img src="./cards/commit-1.svg?v=750f3a8f39" alt="xvo-cam · Dec 27 · d369854 · Clarify Wi-Fi and QR pairing steps" width="100%"></a>
 
-<a href="https://github.com/markedjs/marked/commit/59f801ed6b8ed7c7313cbc38832c07a5263768a1"><img src="./cards/commit-2.svg?v=1d89bd0e3d" alt="marked · Dec 25 · 59f801e · docs(demo): avoid reusing a previous release in the legacy bundle loader (#4534)" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-cam/commit/cfa21f8a525316af861e0ac34b841628b86ae844"><img src="./cards/commit-2.svg?v=e0a98d5c4a" alt="xvo-cam · Dec 27 · cfa21f8 · Share WebRTC statistics, pace effects to incoming frames and reuse mask buffers" width="100%"></a>
 
-<a href="https://github.com/markedjs/marked/commit/87ffd43f999e802abf1727e30a1cd2febe2c4d7b"><img src="./cards/commit-3.svg?v=7e4392fcd8" alt="marked · Dec 25 · 87ffd43 · docs(demo): wait for the sample before starting the first parse (#4533)" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-cam/commit/379d520184c59bd961c63ef442b36d13894cd2e9"><img src="./cards/commit-3.svg?v=9461b59859" alt="xvo-cam · Dec 27 · 379d520 · Add multi-camera studio, local vision effects and recording, opt-in remote controls and adaptive recovery" width="100%"></a>
 
-<a href="https://github.com/markedjs/marked/commit/1c6871e208b1d3cb2b5ae22cc9f33e3ec5809e5c"><img src="./cards/commit-4.svg?v=50fcf74c7c" alt="marked · Dec 25 · 1c6871e · docs: preserve binary assets in the documentation build (#4532)" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-cam/commit/970984fa60a02edab39ccb915560a8500b142b84"><img src="./cards/commit-4.svg?v=abaea7978d" alt="xvo-cam · Dec 27 · 970984f · Redesign XVO studio with animated optical standby artwork and responsive controls" width="100%"></a>
 
 <a href="mailto:avixwz@gmail.com"><img src="./cards/contact.svg?v=ad65390164" alt="Get in touch · avixwz@gmail.com · Available for full-time roles and freelance projects." width="100%"></a>
 
