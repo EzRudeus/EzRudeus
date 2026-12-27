@@ -35,7 +35,7 @@ I like building tools for everyday tasks, from turning a phone into a webcam to 
 
 <!-- activity -->
 
-![GitHub activity: 86 contributions on 7 days over the last year](./activity.svg)
+![GitHub activity: 87 contributions on 8 days over the last year](./activity.svg)
 
 <br>
 
