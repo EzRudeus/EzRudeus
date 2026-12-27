@@ -1,16 +1,24 @@
 <div align="center">
 
-# Rudeus · Rudy
+# Rudeus
 
 **Full-stack developer · Open-source contributor · Open to work**
 
 [Portfolio](https://ezrudys.vercel.app/) · [Projects](https://ezrudys.vercel.app/projects) · [Email](mailto:avixwz@gmail.com) · [X](https://x.com/EzRudeus)
 
+<br>
+
 <p><img src="https://media1.tenor.com/m/Bt4yNSnmyOwAAAAC/mushoku-tensei.gif" width="320" alt="Mushoku Tensei"></p>
 
 </div>
 
-I’m Rudy, a recent graduate. I spend most of my time contributing to open-source projects and building my own kits and tools. I work with TypeScript, React and Next.js, and I build Discord bots in JavaScript.
+<br>
+
+I’m **Rudy**, a recent graduate and open-source contributor. I build web apps with **TypeScript, React and Next.js**, and Discord bots with **JavaScript**.
+
+I like building tools for everyday tasks, from turning a phone into a webcam to editing files in the browser.
+
+<br>
 
 ## Featured projects
 
@@ -21,12 +29,25 @@ I’m Rudy, a recent graduate. I spend most of my time contributing to open-sour
 | [How](https://github.com/EzRudeus/how) | Markdown prompts and checklists for exploring codebases and tracking down bugs. |
 | [Portfolio](https://github.com/EzRudeus/myportfolio) | My personal site with an interactive valley and a music player that visualizes audio. |
 
+<br>
+
 ## GitHub activity
 
 <!-- activity -->
+
 ![GitHub activity: 86 contributions on 7 days over the last year](./activity.svg)
 
-Project commits exclude updates to this profile.
+<br>
+
+### Recent pull requests
+
+| Status | Repository | Pull request |
+| --- | --- | --- |
+| Closed | lingdojo/kana-dojo | [content: add new japanese proverb](https://github.com/lingdojo/kana-dojo/pull/36251) |
+| Closed | lingdojo/kana-dojo | [content: add new japan fact](https://github.com/lingdojo/kana-dojo/pull/36252) |
+| Closed | lingdojo/kana-dojo | [content: add new grammar point](https://github.com/lingdojo/kana-dojo/pull/36253) |
+
+<br>
 
 ### Recent commits
 
@@ -38,6 +59,12 @@ Project commits exclude updates to this profile.
 | Dec 25 | [marked](https://github.com/markedjs/marked) | [docs: preserve binary assets in the documentation build (#4532)](https://github.com/markedjs/marked/commit/1c6871e208b1d3cb2b5ae22cc9f33e3ec5809e5c) |
 | Dec 24 | [marked](https://github.com/markedjs/marked) | [docs(demo): compare parser inputs separately to avoid stale pr…](https://github.com/markedjs/marked/commit/4620b01d8a4f8a48ada6a0cb020686c1fe7f9739) |
 
+<sub>Updated automatically from public GitHub activity. Project commits exclude profile updates.</sub>
+
 <!-- /activity -->
 
-**Looking for a developer?** I’m available for full-time roles and freelance work. [Email me](mailto:avixwz@gmail.com).
+<br>
+
+## Get in touch
+
+I’m open to **full-time roles** and **freelance projects**. [Email me](mailto:avixwz@gmail.com) or [find me on X](https://x.com/EzRudeus).

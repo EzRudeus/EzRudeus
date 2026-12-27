@@ -23,11 +23,12 @@ async function calendar(){
   const counts=new Map([...html.matchAll(/for="(contribution-day-component-[^"]+)"[^>]*>(No|[\d,]+) contributions? on /g)].map(m=>[m[1],Number(m[2].replaceAll(',',''))||0]));
   return Array.from(html.matchAll(/data-date="([\d-]+)"[^>]*id="(contribution-day-component-[^"]+)"/g),m=>({date:m[1],contributionCount:counts.get(m[2])})).sort((a,b)=>a.date.localeCompare(b.date));
 }
-const [days,profile,results]=await Promise.all([
+const [days,profile,results,pulls]=await Promise.all([
   calendar(),api('users/'+user),
-  api('search/commits?q='+encodeURIComponent('author:'+user+' is:public -repo:'+user+'/'+user)+'&sort=committer-date&order=desc&per_page=25')
+  api('search/commits?q='+encodeURIComponent('author:'+user+' is:public -repo:'+user+'/'+user)+'&sort=committer-date&order=desc&per_page=25'),
+  api('search/issues?q=author:'+user+'+is:pr+is:public&sort=updated&order=desc&per_page=3')
 ]);
-if(days.length<360||days.some(d=>!Number.isInteger(d.contributionCount))||results.incomplete_results||!results.items.length)throw Error('Incomplete GitHub response');
+if(days.length<360||days.some(d=>!Number.isInteger(d.contributionCount))||pulls.incomplete_results||results.incomplete_results||!results.items.length)throw Error('Incomplete GitHub response');
 const total=days.reduce((sum,d)=>sum+d.contributionCount,0);
 const active=days.filter(d=>d.contributionCount).length;
 const dateFormat=(day,opts)=>new Date(day).toLocaleDateString('en-US',{timeZone:'UTC',...opts});
@@ -53,10 +54,7 @@ colors.forEach((color,i)=>{svg+='<rect x="'+(681+i*15)+'" y="238" width="12" hei
 text(764,249,'More');
 svg+='</g></svg>\n';
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replace(/[\\|\x60*_[\]~]/g,'\\$&');
-// Omit retired features from the feed without changing contribution totals.
-const rows=results.items.filter(item =>
-  !/\bsnake\b|circuit[- ]radio|\/game\b/i.test(item.commit.message.split(/\r?\n/)[0])
-).slice(0,5).map(item=>{
+const rows=results.items.slice(0,5).map(item=>{
   const repo=item.repository;
   const msg=item.commit.message.split(/\r?\n/)[0].trim();
   const title=escape(msg.length>65?msg.slice(0,62)+'…':msg);
@@ -64,7 +62,22 @@ const rows=results.items.filter(item =>
   return '| '+when+' | ['+escape(repo.name)+']('+repo.html_url+') | ['+title+']('+item.html_url+') |';
 });
 const readme=await readFile('README.md','utf8');
-const block=['<!-- activity -->','![GitHub activity: '+total+' contributions on '+active+' days over the last year](./activity.svg)','','Project commits exclude updates to this profile.','','### Recent commits','','| Date | Project | Change |','| --- | --- | --- |',...rows,'','<!-- /activity -->'].join('\n');
-if(!readme.includes('<!-- /activity -->'))throw Error('Missing activity markers');
+const reviews=pulls.items.map(pr=>{
+  const project=pr.repository_url.split('/').slice(-2).join('/');
+  const state=pr.pull_request.merged_at?'Merged':pr.state==='open'?'Open':'Closed';
+  const title=pr.title.length>64?pr.title.slice(0,61)+'…':pr.title;
+  return '| '+state+' | '+escape(project)+' | ['+escape(title)+']('+pr.html_url+') |';
+});
+const block=[
+  '<!-- activity -->','',
+  '![GitHub activity: '+total+' contributions on '+active+' days over the last year](./activity.svg)',
+  '', '<br>', '', '### Recent pull requests', '',
+  '| Status | Repository | Pull request |','| --- | --- | --- |',...reviews,
+  '', '<br>', '', '### Recent commits', '',
+  '| Date | Project | Change |','| --- | --- | --- |',...rows,
+  '', '<sub>Updated automatically from public GitHub activity. Project commits exclude profile updates.</sub>',
+  '', '<!-- /activity -->'
+].join('\n');
+if(!/<!-- activity -->[\s\S]*?<!-- \/activity -->/.test(readme))throw Error('Missing activity markers');
 await writeFile('activity.svg',svg);
 await writeFile('README.md',readme.replace(/<!-- activity -->[\s\S]*?<!-- \/activity -->/,()=>block));
