@@ -28,7 +28,7 @@
 
 ## GitHub activity
 
-![GitHub activity: 88 contributions on 8 days over the last year](./activity.svg)
+![GitHub activity: 89 contributions on 8 days over the last year](./activity.svg)
 
 ### Recent pull requests
 
@@ -40,15 +40,15 @@
 
 ### Recent commits
 
-<a href="https://github.com/EzRudeus/how/commit/c04a499e6196c7555b1543893f37d78d0bde111f"><img src="./cards/commit-0.svg?v=1ec715e112" alt="how · Dec 25 · c04a499 · feat: unify prompt, development and contribution workflows in Overlord" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-cam/commit/0978f4d79ea3448d37fb3173c6e098f7dcce254f"><img src="./cards/commit-0.svg?v=fd1787627b" alt="xvo-cam · Dec 27 · 0978f4d · Improve React camera studio with preview grid, framing reset and clearer pairing" width="100%"></a>
 
-<a href="https://github.com/markedjs/marked/commit/59f801ed6b8ed7c7313cbc38832c07a5263768a1"><img src="./cards/commit-1.svg?v=1d89bd0e3d" alt="marked · Dec 25 · 59f801e · docs(demo): avoid reusing a previous release in the legacy bundle loader (#4534)" width="100%"></a>
+<a href="https://github.com/EzRudeus/how/commit/c04a499e6196c7555b1543893f37d78d0bde111f"><img src="./cards/commit-1.svg?v=1ec715e112" alt="how · Dec 25 · c04a499 · feat: unify prompt, development and contribution workflows in Overlord" width="100%"></a>
 
-<a href="https://github.com/markedjs/marked/commit/87ffd43f999e802abf1727e30a1cd2febe2c4d7b"><img src="./cards/commit-2.svg?v=7e4392fcd8" alt="marked · Dec 25 · 87ffd43 · docs(demo): wait for the sample before starting the first parse (#4533)" width="100%"></a>
+<a href="https://github.com/markedjs/marked/commit/59f801ed6b8ed7c7313cbc38832c07a5263768a1"><img src="./cards/commit-2.svg?v=1d89bd0e3d" alt="marked · Dec 25 · 59f801e · docs(demo): avoid reusing a previous release in the legacy bundle loader (#4534)" width="100%"></a>
 
-<a href="https://github.com/markedjs/marked/commit/1c6871e208b1d3cb2b5ae22cc9f33e3ec5809e5c"><img src="./cards/commit-3.svg?v=50fcf74c7c" alt="marked · Dec 25 · 1c6871e · docs: preserve binary assets in the documentation build (#4532)" width="100%"></a>
+<a href="https://github.com/markedjs/marked/commit/87ffd43f999e802abf1727e30a1cd2febe2c4d7b"><img src="./cards/commit-3.svg?v=7e4392fcd8" alt="marked · Dec 25 · 87ffd43 · docs(demo): wait for the sample before starting the first parse (#4533)" width="100%"></a>
 
-<a href="https://github.com/markedjs/marked/commit/4620b01d8a4f8a48ada6a0cb020686c1fe7f9739"><img src="./cards/commit-4.svg?v=5ff7fe853a" alt="marked · Dec 24 · 4620b01 · docs(demo): compare parser inputs separately to avoid stale previews (#4528)" width="100%"></a>
+<a href="https://github.com/markedjs/marked/commit/1c6871e208b1d3cb2b5ae22cc9f33e3ec5809e5c"><img src="./cards/commit-4.svg?v=50fcf74c7c" alt="marked · Dec 25 · 1c6871e · docs: preserve binary assets in the documentation build (#4532)" width="100%"></a>
 
 <a href="mailto:avixwz@gmail.com"><img src="./cards/contact.svg?v=ad65390164" alt="Get in touch · avixwz@gmail.com · Available for full-time roles and freelance projects." width="100%"></a>
 
