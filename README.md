@@ -32,11 +32,11 @@
 
 ### Recent pull requests
 
-<a href="https://github.com/EzRudeus/xvo-kit/pull/1"><img src="./cards/pr-0.svg?v=8e7fa2792a" alt="EzRudeus/xvo-kit #1 · Merged · Build XVO Kit: 13 local browser tools" width="100%"></a>
+<a href="https://github.com/chartjs/Chart.js/pull/12734"><img src="./cards/pr-0.svg?v=c795eb3bc8" alt="chartjs/Chart.js #12734 · Open · fix: restore custom array methods when the last listener detaches" width="100%"></a>
 
-<a href="https://github.com/lingdojo/kana-dojo/pull/36251"><img src="./cards/pr-1.svg?v=0b6ee4a4f7" alt="lingdojo/kana-dojo #36251 · Closed · content: add new japanese proverb" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/pull/1"><img src="./cards/pr-1.svg?v=8e7fa2792a" alt="EzRudeus/xvo-kit #1 · Merged · Build XVO Kit: 13 local browser tools" width="100%"></a>
 
-<a href="https://github.com/lingdojo/kana-dojo/pull/36252"><img src="./cards/pr-2.svg?v=8ce1f4bd46" alt="lingdojo/kana-dojo #36252 · Closed · content: add new japan fact" width="100%"></a>
+<a href="https://github.com/lingdojo/kana-dojo/pull/36251"><img src="./cards/pr-2.svg?v=0b6ee4a4f7" alt="lingdojo/kana-dojo #36251 · Closed · content: add new japanese proverb" width="100%"></a>
 
 ### Recent commits
 
