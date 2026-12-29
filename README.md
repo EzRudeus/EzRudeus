@@ -28,27 +28,27 @@
 
 ## GitHub activity
 
-![GitHub activity: 95 contributions on 8 days over the last year](./activity.svg)
+![GitHub activity: 149 contributions on 10 days over the last year](./activity.svg)
 
 ### Recent pull requests
 
 <a href="https://github.com/chartjs/Chart.js/pull/12734"><img src="./cards/pr-0.svg?v=c795eb3bc8" alt="chartjs/Chart.js #12734 · Open · fix: restore custom array methods when the last listener detaches" width="100%"></a>
 
-<a href="https://github.com/excalidraw/excalidraw/pull/13167"><img src="./cards/pr-1.svg?v=7839853fc9" alt="excalidraw/excalidraw #13167 · Open · fix(editor): abort export when the destination check fails" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/pull/9"><img src="./cards/pr-1.svg?v=1b59ea4afe" alt="EzRudeus/xvo-kit #9 · Merged · Use a transparent XVO monogram for XVO Kit" width="100%"></a>
 
-<a href="https://github.com/excalidraw/excalidraw/pull/13168"><img src="./cards/pr-2.svg?v=dfdb1226d2" alt="excalidraw/excalidraw #13168 · Open · fix(editor): recognize GIF87a files without a MIME type" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/pull/8"><img src="./cards/pr-2.svg?v=e11626e181" alt="EzRudeus/xvo-kit #8 · Merged · Align Passport Photo Maker panels and refresh monthly expense cards and A4 preview" width="100%"></a>
 
 ### Recent commits
 
-<a href="https://github.com/EzRudeus/xvo-cam/commit/5f1d643e6787cd1d8f0e78e54e80eecf5806330c"><img src="./cards/commit-0.svg?v=f2a2cf84bf" alt="xvo-cam · Dec 27 · 5f1d643 · Explain local media handling and add Terms &amp; Privacy for desktop and phone" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/89338746be0ce642c13bd6c080ccb92c4e9832ca"><img src="./cards/commit-0.svg?v=38a3151164" alt="xvo-kit · Dec 29 · 8933874 · Refresh XV branding and give tool guides and related links a responsive layout" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-cam/commit/d369854b48ba555080bac771b8426ea92409d60c"><img src="./cards/commit-1.svg?v=750f3a8f39" alt="xvo-cam · Dec 27 · d369854 · Clarify Wi-Fi and QR pairing steps" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/8004ef488ba4710a1eb2b28448b2d3573b9e3c21"><img src="./cards/commit-1.svg?v=832e17eda6" alt="xvo-kit · Dec 29 · 8004ef4 · Merge pull request #9 from EzRudeus/transparent-xvo-mark" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-cam/commit/cfa21f8a525316af861e0ac34b841628b86ae844"><img src="./cards/commit-2.svg?v=e0a98d5c4a" alt="xvo-cam · Dec 27 · cfa21f8 · Share WebRTC statistics, pace effects to incoming frames and reuse mask buffers" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/9092ffefb837af8fd47f30c4120d1997af81778a"><img src="./cards/commit-2.svg?v=c58cd0ac96" alt="xvo-kit · Dec 29 · 9092ffe · Use a transparent, theme-aware XVO monogram across XVO Kit and its app icons" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-cam/commit/379d520184c59bd961c63ef442b36d13894cd2e9"><img src="./cards/commit-3.svg?v=9461b59859" alt="xvo-cam · Dec 27 · 379d520 · Add multi-camera studio, local vision effects and recording, opt-in remote controls and adaptive recovery" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/93fce8158cc5fa7bfffff3daab509140484c03f8"><img src="./cards/commit-3.svg?v=1ec0374e38" alt="xvo-kit · Dec 29 · 93fce81 · Merge pull request #8 from EzRudeus/monthly-card-layout" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-cam/commit/970984fa60a02edab39ccb915560a8500b142b84"><img src="./cards/commit-4.svg?v=abaea7978d" alt="xvo-cam · Dec 27 · 970984f · Redesign XVO studio with animated optical standby artwork and responsive controls" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/e41d3ce33afceca5ffe71368006ba65ef4b90f85"><img src="./cards/commit-4.svg?v=dd7c3d4015" alt="xvo-kit · Dec 29 · e41d3ce · Merge pull request #7 from EzRudeus/xvo-kit-branding" width="100%"></a>
 
 <a href="mailto:avixwz@gmail.com"><img src="./cards/contact.svg?v=ad65390164" alt="Get in touch · avixwz@gmail.com · Available for full-time roles and freelance projects." width="100%"></a>
 
