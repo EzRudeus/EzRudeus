@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="90" viewBox="0 0 840 90" role="img" aria-label="xvo-kit · Dec 29 · e41d3ce · Merge pull request #7 from EzRudeus/xvo-kit-branding">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="90" viewBox="0 0 840 90" role="img" aria-label="xvo-kit · Dec 29 · 8933874 · Refresh XV branding and give tool guides and related links a responsive layout">
   <defs><clipPath id="card"><rect width="840" height="90" rx="14"/></clipPath></defs>
   <g clip-path="url(#card)" fill="#91d8ff">
     <rect width="840" height="90" fill="#0c1515"/>
@@ -8,8 +8,8 @@
     <path transform="translate(31 33) scale(1.5)" fill-rule="evenodd" d="M0 7h4V4h8v3h4v2h-4v3H4V9H0zm6-1v4h4V6z"/>
     <g font-family="ui-monospace,monospace">
       <text x="87" y="36" font-size="20" font-weight="bold">xvo-kit</text>
-      <text x="87" y="64" font-size="16" fill="#d3e2df">Merge pull request #7 from EzRudeus/xvo-kit-branding</text>
-      <text x="723" y="35" font-size="15" text-anchor="end">Dec 29 · e41d3ce</text>
+      <text x="87" y="64" font-size="16" fill="#d3e2df">Refresh XV branding and give tool guides and related links a re…</text>
+      <text x="723" y="35" font-size="15" text-anchor="end">Dec 29 · 8933874</text>
     </g>
     <path d="M781 54l18-18m-15 0h15v15" stroke="#91d8ff" fill="none" stroke-width="3"/>
   </g>

@@ -28,27 +28,27 @@
 
 ## GitHub activity
 
-![GitHub activity: 149 contributions on 10 days over the last year](./activity.svg)
+![GitHub activity: 152 contributions on 10 days over the last year](./activity.svg)
 
 ### Recent pull requests
 
-<a href="https://github.com/chartjs/Chart.js/pull/12734"><img src="./cards/pr-0.svg?v=c795eb3bc8" alt="chartjs/Chart.js #12734 · Open · fix: restore custom array methods when the last listener detaches" width="100%"></a>
+<a href="https://github.com/axios/axios/pull/11639"><img src="./cards/pr-0.svg?v=a8f39bee23" alt="axios/axios #11639 · Open · fix(examples): serve demo pages, built assets and handlers from the correct paths" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/pull/9"><img src="./cards/pr-1.svg?v=1b59ea4afe" alt="EzRudeus/xvo-kit #9 · Merged · Use a transparent XVO monogram for XVO Kit" width="100%"></a>
+<a href="https://github.com/chartjs/Chart.js/pull/12734"><img src="./cards/pr-1.svg?v=c795eb3bc8" alt="chartjs/Chart.js #12734 · Open · fix: restore custom array methods when the last listener detaches" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/pull/8"><img src="./cards/pr-2.svg?v=e11626e181" alt="EzRudeus/xvo-kit #8 · Merged · Align Passport Photo Maker panels and refresh monthly expense cards and A4 preview" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/pull/9"><img src="./cards/pr-2.svg?v=1b59ea4afe" alt="EzRudeus/xvo-kit #9 · Merged · Use a transparent XVO monogram for XVO Kit" width="100%"></a>
 
 ### Recent commits
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/89338746be0ce642c13bd6c080ccb92c4e9832ca"><img src="./cards/commit-0.svg?v=38a3151164" alt="xvo-kit · Dec 29 · 8933874 · Refresh XV branding and give tool guides and related links a responsive layout" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/72fb737231941a9f7360b80c2970e33443b7abea"><img src="./cards/commit-0.svg?v=e7289f9dc9" alt="xvo-kit · Dec 29 · 72fb737 · Keep comparison handles visible at both limits and fill unused image preview space" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/8004ef488ba4710a1eb2b28448b2d3573b9e3c21"><img src="./cards/commit-1.svg?v=832e17eda6" alt="xvo-kit · Dec 29 · 8004ef4 · Merge pull request #9 from EzRudeus/transparent-xvo-mark" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/2e7c20165faec3c42695f4c5774ba21227b5d866"><img src="./cards/commit-1.svg?v=f38731bd99" alt="xvo-kit · Dec 29 · 2e7c201 · Drag anywhere to compare images, align compressor panels and simplify selected buttons" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/9092ffefb837af8fd47f30c4120d1997af81778a"><img src="./cards/commit-2.svg?v=c58cd0ac96" alt="xvo-kit · Dec 29 · 9092ffe · Use a transparent, theme-aware XVO monogram across XVO Kit and its app icons" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/bc77f3016a722a80cdf72dcb7465d89e0bd7e52d"><img src="./cards/commit-2.svg?v=1c528e5ee9" alt="xvo-kit · Dec 29 · bc77f30 · Align all three Excel to PDF cards and both preview surfaces" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/93fce8158cc5fa7bfffff3daab509140484c03f8"><img src="./cards/commit-3.svg?v=1ec0374e38" alt="xvo-kit · Dec 29 · 93fce81 · Merge pull request #8 from EzRudeus/monthly-card-layout" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/7e88d9d7025a0c81f2a542431765832e15682d71"><img src="./cards/commit-3.svg?v=3d7caba639" alt="xvo-kit · Dec 29 · 7e88d9d · Redesign Gradient Generator, align spreadsheet previews and move notifications to the top right" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/e41d3ce33afceca5ffe71368006ba65ef4b90f85"><img src="./cards/commit-4.svg?v=dd7c3d4015" alt="xvo-kit · Dec 29 · e41d3ce · Merge pull request #7 from EzRudeus/xvo-kit-branding" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/89338746be0ce642c13bd6c080ccb92c4e9832ca"><img src="./cards/commit-4.svg?v=38a3151164" alt="xvo-kit · Dec 29 · 8933874 · Refresh XV branding and give tool guides and related links a responsive layout" width="100%"></a>
 
 <a href="mailto:avixwz@gmail.com"><img src="./cards/contact.svg?v=ad65390164" alt="Get in touch · avixwz@gmail.com · Available for full-time roles and freelance projects." width="100%"></a>
 
