@@ -28,27 +28,27 @@
 
 ## GitHub activity
 
-![GitHub activity: 155 contributions on 11 days over the last year](./activity.svg)
+![GitHub activity: 173 contributions on 11 days over the last year](./activity.svg)
 
 ### Recent pull requests
 
-<a href="https://github.com/excalidraw/excalidraw/pull/13167"><img src="./cards/pr-0.svg?v=cedc6d01ac" alt="excalidraw/excalidraw #13167 · Closed · fix(editor): abort export when the destination check fails" width="100%"></a>
+<a href="https://github.com/axios/axios/pull/11692"><img src="./cards/pr-0.svg?v=36eb3ac250" alt="axios/axios #11692 · Open · fix(fetch): preserve view bytes when tracking streamed uploads" width="100%"></a>
 
-<a href="https://github.com/excalidraw/excalidraw/pull/13168"><img src="./cards/pr-1.svg?v=77f40f0cdd" alt="excalidraw/excalidraw #13168 · Closed · fix(editor): recognize GIF87a files without a MIME type" width="100%"></a>
+<a href="https://github.com/openai/whisper/pull/3006"><img src="./cards/pr-1.svg?v=1a3428b602" alt="openai/whisper #3006 · Open · Handle extra whitespace in English perfect-tense contractions" width="100%"></a>
 
-<a href="https://github.com/chartjs/Chart.js/pull/12734"><img src="./cards/pr-2.svg?v=53d3319058" alt="chartjs/Chart.js #12734 · Closed · fix: restore custom array methods when the last listener detaches" width="100%"></a>
+<a href="https://github.com/trekhleb/javascript-algorithms/pull/2280"><img src="./cards/pr-2.svg?v=16fb0e4c23" alt="trekhleb/javascript-algorithms #2280 · Open · Reject ragged matrices before arithmetic and transposition" width="100%"></a>
 
 ### Recent commits
 
-<a href="https://github.com/EzRudeus/how/commit/e7b35822f4b3e1c34950831bc2f1621e9466301e"><img src="./cards/commit-0.svg?v=ecc86e99ad" alt="how · Dec 29 · e7b3582 · Merge pull request #11 from EzRudeus/overlord-installer" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/889140d4b9ed29004cc41326c2ece3cf01631ced"><img src="./cards/commit-0.svg?v=35caf517ab" alt="xvo-kit · Dec 30 · 889140d · Merge pull request #12 from EzRudeus/ui/mint-sliders" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/how/commit/950b7a82658b519a883cda91e906a4fbc0f7bbcf"><img src="./cards/commit-1.svg?v=dc8c34d083" alt="how · Dec 29 · 950b7a8 · Combine Overlord workflows and add a dependency-free multi-agent installer" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/748d516c6f3002525c6dfb2efc3b8fdc2187fa0e"><img src="./cards/commit-1.svg?v=ecba2b1f1f" alt="xvo-kit · Dec 30 · 748d516 · Merge pull request #11 from EzRudeus/perf/smooth-controls" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/72fb737231941a9f7360b80c2970e33443b7abea"><img src="./cards/commit-2.svg?v=e7289f9dc9" alt="xvo-kit · Dec 29 · 72fb737 · Keep comparison handles visible at both limits and fill unused image preview space" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/5b67687d5ce9aefbc24ab326a15eb23de629a31b"><img src="./cards/commit-2.svg?v=aa1c82bbc2" alt="xvo-kit · Dec 30 · 5b67687 · Show compression quality and sync PNG palette presets with the slider" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/2e7c20165faec3c42695f4c5774ba21227b5d866"><img src="./cards/commit-3.svg?v=f38731bd99" alt="xvo-kit · Dec 29 · 2e7c201 · Drag anywhere to compare images, align compressor panels and simplify selected buttons" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/1ebe02f5cb9c90b98d00de0a8c14f4e8d6221cee"><img src="./cards/commit-3.svg?v=fb6a78cfd7" alt="xvo-kit · Dec 30 · 1ebe02f · Merge pull request #10 from EzRudeus/feature/workspace-release" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/bc77f3016a722a80cdf72dcb7465d89e0bd7e52d"><img src="./cards/commit-4.svg?v=1c528e5ee9" alt="xvo-kit · Dec 29 · bc77f30 · Align all three Excel to PDF cards and both preview surfaces" width="100%"></a>
+<a href="https://github.com/EzRudeus/how/commit/e7b35822f4b3e1c34950831bc2f1621e9466301e"><img src="./cards/commit-4.svg?v=ecc86e99ad" alt="how · Dec 29 · e7b3582 · Merge pull request #11 from EzRudeus/overlord-installer" width="100%"></a>
 
 <a href="mailto:avixwz@gmail.com"><img src="./cards/contact.svg?v=ad65390164" alt="Get in touch · avixwz@gmail.com · Available for full-time roles and freelance projects." width="100%"></a>
 
