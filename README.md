@@ -28,27 +28,27 @@
 
 ## GitHub activity
 
-![GitHub activity: 173 contributions on 11 days over the last year](./activity.svg)
+![GitHub activity: 275 contributions on 14 days over the last year](./activity.svg)
 
 ### Recent pull requests
 
-<a href="https://github.com/axios/axios/pull/11692"><img src="./cards/pr-0.svg?v=36eb3ac250" alt="axios/axios #11692 · Open · fix(fetch): preserve view bytes when tracking streamed uploads" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/pull/15"><img src="./cards/pr-0.svg?v=cf5d684115" alt="EzRudeus/xvo-kit #15 · Merged · Separate SQL status announcements and defer offscreen dashboard rendering" width="100%"></a>
 
-<a href="https://github.com/openai/whisper/pull/3006"><img src="./cards/pr-1.svg?v=1a3428b602" alt="openai/whisper #3006 · Open · Handle extra whitespace in English perfect-tense contractions" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/pull/14"><img src="./cards/pr-1.svg?v=0c535413b2" alt="EzRudeus/xvo-kit #14 · Merged · Release Tool desk, resilient batch workflows and local workspace controls" width="100%"></a>
 
-<a href="https://github.com/trekhleb/javascript-algorithms/pull/2280"><img src="./cards/pr-2.svg?v=16fb0e4c23" alt="trekhleb/javascript-algorithms #2280 · Open · Reject ragged matrices before arithmetic and transposition" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/pull/13"><img src="./cards/pr-2.svg?v=ecf8d8e83a" alt="EzRudeus/xvo-kit #13 · Merged · Open copied tool links locally and fix keyboard navigation in search" width="100%"></a>
 
 ### Recent commits
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/889140d4b9ed29004cc41326c2ece3cf01631ced"><img src="./cards/commit-0.svg?v=35caf517ab" alt="xvo-kit · Dec 30 · 889140d · Merge pull request #12 from EzRudeus/ui/mint-sliders" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/43fb998efe66fbae7967efbe43943812760ea79c"><img src="./cards/commit-0.svg?v=5e97022964" alt="xvo-kit · Dec 30 · 43fb998 · Merge pull request #15 from EzRudeus/fix/desk-verification" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/748d516c6f3002525c6dfb2efc3b8fdc2187fa0e"><img src="./cards/commit-1.svg?v=ecba2b1f1f" alt="xvo-kit · Dec 30 · 748d516 · Merge pull request #11 from EzRudeus/perf/smooth-controls" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/8b343431db9defef202d38e1a9d160460ac44eff"><img src="./cards/commit-1.svg?v=aa0a29ddb6" alt="xvo-kit · Dec 30 · 8b34343 · Merge pull request #14 from EzRudeus/release/workspace" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/5b67687d5ce9aefbc24ab326a15eb23de629a31b"><img src="./cards/commit-2.svg?v=aa1c82bbc2" alt="xvo-kit · Dec 30 · 5b67687 · Show compression quality and sync PNG palette presets with the slider" width="100%"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/a6649098b3b83d98a01f6564b0e681ddefa4f798"><img src="./cards/commit-2.svg?v=9773b21b1e" alt="xvo-kit · Dec 30 · a664909 · Merge pull request #13 from EzRudeus/fix/tool-discovery" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/commit/1ebe02f5cb9c90b98d00de0a8c14f4e8d6221cee"><img src="./cards/commit-3.svg?v=fb6a78cfd7" alt="xvo-kit · Dec 30 · 1ebe02f · Merge pull request #10 from EzRudeus/feature/workspace-release" width="100%"></a>
+<a href="https://github.com/EzRudeus/how/commit/62abbd5a045a7ce7dfe72b6687d8389e482a27d6"><img src="./cards/commit-3.svg?v=13de3cc4cc" alt="how · Dec 30 · 62abbd5 · Merge pull request #13 from EzRudeus/docs/rudy-commands" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/how/commit/e7b35822f4b3e1c34950831bc2f1621e9466301e"><img src="./cards/commit-4.svg?v=ecc86e99ad" alt="how · Dec 29 · e7b3582 · Merge pull request #11 from EzRudeus/overlord-installer" width="100%"></a>
+<a href="https://github.com/EzRudeus/how/commit/49f33c4b6eb7035cef2bfea6d204dd166c208ae3"><img src="./cards/commit-4.svg?v=fcfb54112d" alt="how · Dec 30 · 49f33c4 · List all Rudy workflows for Codex and Claude Code side by side" width="100%"></a>
 
 <a href="mailto:avixwz@gmail.com"><img src="./cards/contact.svg?v=ad65390164" alt="Get in touch · avixwz@gmail.com · Available for full-time roles and freelance projects." width="100%"></a>
 
