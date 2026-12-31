@@ -28,15 +28,15 @@
 
 ## GitHub activity
 
-![GitHub activity: 289 contributions on 15 days over the last year](./activity.svg)
+![GitHub activity: 294 contributions on 15 days over the last year](./activity.svg)
 
 ### Recent pull requests
 
-<a href="https://github.com/EzRudeus/xvo-kit/pull/15"><img src="./cards/pr-0.svg?v=cf5d684115" alt="EzRudeus/xvo-kit #15 · Merged · Separate SQL status announcements and defer offscreen dashboard rendering" width="100%"></a>
+<a href="https://github.com/TheAlgorithms/Python/pull/16075"><img src="./cards/pr-0.svg?v=6163e7988f" alt="TheAlgorithms/Python #16075 · Open · Fix nonterminating check digit calculation for negative barcodes" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/pull/14"><img src="./cards/pr-1.svg?v=0c535413b2" alt="EzRudeus/xvo-kit #14 · Merged · Release Tool desk, resilient batch workflows and local workspace controls" width="100%"></a>
+<a href="https://github.com/firecrawl/firecrawl/pull/6851"><img src="./cards/pr-1.svg?v=7848a03eac" alt="firecrawl/firecrawl #6851 · Open · fix(python-sdk): preserve custom metadata keys in v1 result lookups" width="100%"></a>
 
-<a href="https://github.com/EzRudeus/xvo-kit/pull/13"><img src="./cards/pr-2.svg?v=ecf8d8e83a" alt="EzRudeus/xvo-kit #13 · Merged · Open copied tool links locally and fix keyboard navigation in search" width="100%"></a>
+<a href="https://github.com/anthropics/skills/pull/2528"><img src="./cards/pr-2.svg?v=36e3fa2ccc" alt="anthropics/skills #2528 · Open · fix(skill-creator): report unexpected non-string YAML keys without crashing" width="100%"></a>
 
 ### Recent commits
 
