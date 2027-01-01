@@ -39,32 +39,53 @@ const first=new Date(days[0].date).getUTCDay();
 const colors=['#223e60','#285890','#387ccc','#65adfa','#b4deff'];
 const labels=[['Contributions',total],['Active days',active],['Public repos',profile.public_repos],['Public commits',results.total_count]];
 let svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 268" width="840" role="img" aria-label="GitHub activity"><rect width="840" height="268" rx="16" fill="#10243e"/><g font-family="monospace" fill="#bbd3ed" font-size="14">\n';
+// Keep the route inside the seven calendar rows, even across leap years.
+const lastColumn = Math.floor((days.length + first - 1) / 7);
+const route = [[0,3],[9,3],[9,1],[19,1],[19,5],[32,5],[32,2],[43,2],[43,4],[lastColumn,4]];
+const points = route.map(([col,row]) => [32 + 15*col,126 + 15*row]);
+const frames = points.map(([x,y], i) =>
+  `${i*10}% {transform:translate(${x}px,${y}px)}`).join('\n');
 svg += `<style>
-@media (prefers-reduced-motion: no-preference) {
-  .week { animation: wave 7s ease-in-out infinite; }
-  .number { animation: arrive .7s ease-out; }
-  @keyframes wave { 0%, 16%, 100% { transform: translateY(0); } 8% { transform: translateY(-4px); filter: brightness(1.55); } }
-  @keyframes arrive { from { opacity: .25; transform: translateY(6px); } }
+.runner,.spark { display:none }
+@media (prefers-reduced-motion:no-preference) {
+  .runner { display:inline; animation: run 14s linear infinite, fade 14s linear infinite }
+  .spark { display:inline; opacity:0; animation: pop 14s ease-out infinite }
+  .number { animation: arrive .8s ease-out both }
+  .pulse { animation: pulse 5s ease-in-out infinite }
+  @keyframes run { ${frames} 100% {transform:translate(${points.at(-1)[0]}px,186px)} }
+  @keyframes fade { 0%,98%,100% {opacity:0} 3%,91% {opacity:1} }
+  @keyframes pop { 0% {opacity:1;transform:scale(.2)} 6%,100% {opacity:0;transform:scale(1.6)} }
+  @keyframes arrive { from {opacity:.25;transform:translateY(6px)} }
+  @keyframes pulse { 0%,100% {opacity:.4} 50% {opacity:1} }
 }
 </style>`;
 function text(x,y,t,style=''){svg+='<text x="'+x+'" y="'+y+'" '+style+'>'+t+'</text>\n'}
 labels.forEach(([title,value],i)=>{
-  const ink = '#91ccff';
+  const ink = ['#91ccff','#7ce1cf','#cbb1ff','#ffcf91'][i];
+  svg += `<rect class="pulse" style="animation-delay:-${i}s" x="${26+205*i}" y="82" width="58" height="3" rx="1.5" fill="${ink}"/>`;
   text(26+205*i,36,title);
-  text(26+205*i,71,value,'class="number" fill="'+ink+'" font-size="28" font-weight="bold"');
+  text(26+205*i,71,value,'class="number" style="animation-delay:'+i*100+'ms" fill="'+ink+'" font-size="28" font-weight="bold"');
 });
 let last=-90, cells='';
 days.forEach(({date,contributionCount:n},i)=>{
   const x=26+Math.floor((i+first)/7)*15;
   const y=120+((i+first)%7)*15;
   if(date.endsWith('-01')&&x-last>=49&&x<797){text(x,108,dateFormat(date,{month:'short'}));last=x}
-  if (!i || (i+first)%7 === 0) {
-    if (i) cells += '</g>';
-    cells += `<g class="week" style="animation-delay:${Math.floor((i+first)/7)*85}ms">`;
-  }
   cells+='<rect x="'+x+'" y="'+y+'" width="12" height="12" rx="3" fill="'+colors[n===0?0:n<=2?1:n<=5?2:n<=10?3:4]+'"/>\n';
 });
-svg += cells+'</g>';
+svg += cells;
+for (const i of [1,3,5,7,9]) {
+  const [x,y] = points[i];
+  svg += `<g transform="translate(${x} ${y})"><path class="spark" style="animation-delay:${i*1.4}s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g>`;
+}
+svg += `<g class="runner" shape-rendering="crispEdges">
+<path fill="#08192c" d="M-9-8h7v-4h4v4h7V6H5v4H1V6h-3v4h-5V6h-2Z"/>
+<path fill="#7cebd3" d="M-7-6H7V4H-7Z"/>
+<path fill="#10243e" d="M-4-4H7v6H-4z"/>
+<path fill="#fff" d="M-2-3h2v3h-2zm5 0h2v3H3z"/>
+<path fill="#ffcf71" d="M-2-13h4v4h-4zM-13-2h4v4h-4z"/>
+</g>`;
+
 text(26,249,'Last 12 months');
 text(638,249,'Less');
 colors.forEach((color,i)=>{svg+='<rect x="'+(681+i*15)+'" y="238" width="12" height="12" rx="3" fill="'+color+'"/>'});
@@ -110,12 +131,21 @@ async function group(kind, heading, entries, color) {
     const alt = esc([repo,title,state,when].join(' · '));
     const image = `<svg xmlns="http://www.w3.org/2000/svg" width="270" height="164" viewBox="0 0 270 164">
 <title>${alt}</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .track { animation: sweep 7s ease-in-out ${i*1.2}s infinite; }
+  .symbol { animation: lift 7s ease-in-out ${i*1.2}s infinite; }
+  @keyframes sweep { 0% {transform:translateX(0);opacity:0} 6% {opacity:1} 32%,100% {transform:translateX(203px);opacity:0} }
+  @keyframes lift { 0%,18%,100% {transform:translateY(0)} 9% {transform:translateY(-3px)} }
+}
+</style>
 <rect width="270" height="164" rx="14" fill="#10243e"/>
-<path transform="translate(13 12) scale(.84)" d="${icons[kind]}" stroke="${accent}" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="symbol"><path transform="translate(13 12) scale(.84)" d="${icons[kind]}" stroke="${accent}" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
 <g font-family="monospace" font-size="12" fill="#bbd3ed">
 <text x="40" y="26" fill="${accent}" font-weight="bold">${esc(wrap(repo,29,1)[0])}</text>
 ${wrap(title,28,3).map((line,j)=>`<text x="15" y="${57+21*j}" fill="#f2f7ff" font-size="14">${esc(line)}</text>`).join('\n')}
 <path d="M15 118h240" stroke="#2c4665"/>
+<path class="track" d="M15 118h37" stroke="${accent}" stroke-width="2" stroke-linecap="round"/>
 <text x="15" y="145" fill="${accent}">${state}</text>
 <text x="255" y="145" text-anchor="end">${when}</text>
 </g></svg>\n`;
