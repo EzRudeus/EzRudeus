@@ -7,9 +7,9 @@
   @keyframes arrive { from { opacity: .25; transform: translateY(6px); } }
 }
 </style><text x="26" y="36" >Contributions</text>
-<text x="26" y="71" class="number" fill="#91ccff" font-size="28" font-weight="bold">612</text>
+<text x="26" y="71" class="number" fill="#91ccff" font-size="28" font-weight="bold">513</text>
 <text x="231" y="36" >Active days</text>
-<text x="231" y="71" class="number" fill="#91ccff" font-size="28" font-weight="bold">17</text>
+<text x="231" y="71" class="number" fill="#91ccff" font-size="28" font-weight="bold">16</text>
 <text x="436" y="36" >Public repos</text>
 <text x="436" y="71" class="number" fill="#91ccff" font-size="28" font-weight="bold">25</text>
 <text x="641" y="36" >Public commits</text>
@@ -396,7 +396,6 @@
 <rect x="806" y="165" width="12" height="12" rx="3" fill="#b4deff"/>
 <rect x="806" y="180" width="12" height="12" rx="3" fill="#b4deff"/>
 <rect x="806" y="195" width="12" height="12" rx="3" fill="#b4deff"/>
-<rect x="806" y="210" width="12" height="12" rx="3" fill="#b4deff"/>
 </g><text x="26" y="249" >Last 12 months</text>
 <text x="638" y="249" >Less</text>
 <rect x="681" y="238" width="12" height="12" rx="3" fill="#223e60"/><rect x="696" y="238" width="12" height="12" rx="3" fill="#285890"/><rect x="711" y="238" width="12" height="12" rx="3" fill="#387ccc"/><rect x="726" y="238" width="12" height="12" rx="3" fill="#65adfa"/><rect x="741" y="238" width="12" height="12" rx="3" fill="#b4deff"/><text x="764" y="249" >More</text>
