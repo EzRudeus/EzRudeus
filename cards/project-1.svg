@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="164" viewBox="0 0 270 164">
+<title>xvo-kit · Edit photos, PDFs and spreadsheets in your browser. · Pushed · Dec 30, 2026</title>
+<rect width="270" height="164" rx="14" fill="#10243e"/>
+<path transform="translate(13 12) scale(.84)" d="M4 3h16v18H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm-2 16q0-2 2-2h16M7 7v6" stroke="#7ce1cf" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g font-family="monospace" font-size="12" fill="#bbd3ed">
+<text x="40" y="26" fill="#7ce1cf" font-weight="bold">xvo-kit</text>
+<text x="15" y="57" fill="#f2f7ff" font-size="14">Edit photos, PDFs and</text>
+<text x="15" y="78" fill="#f2f7ff" font-size="14">spreadsheets in your</text>
+<text x="15" y="99" fill="#f2f7ff" font-size="14">browser.</text>
+<path d="M15 118h240" stroke="#2c4665"/>
+<text x="15" y="145" fill="#7ce1cf">Pushed</text>
+<text x="255" y="145" text-anchor="end">Dec 30, 2026</text>
+</g></svg>
