@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="268" viewBox="0 0 840 268">
+<title>Rudy · Full-stack developer</title>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#174389"/><stop offset=".75" stop-color="#7ccaff"/><stop offset="1" stop-color="#ffd2a0"/></linearGradient>
+ <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle fill="#c9e1fa" r="1.5" cx="3" cy="3"/></pattern>
+ <clipPath id="window"><rect x="452" y="37" width="350" height="194" rx="11"/></clipPath>
+ <path id="pine" d="M0 0l-9 20h4l-10 18h6l-11 19h17v11h6V57h17L9 38h6L5 20h4Z"/>
+</defs>
+<style>
+text {font-family:Arial,sans-serif} .mono {font-family:monospace}
+@media(prefers-reduced-motion:no-preference){.stars{animation:glint 4s ease-in-out infinite alternate}@keyframes glint{to{opacity:.4}}}
+</style>
+<rect width="840" height="268" rx="18" fill="#e7f2ff"/>
+<rect width="416" height="260" x="420" y="4" fill="url(#dots)"/>
+<text x="39" y="56" class="mono" fill="#165ba8" font-size="16" font-weight="bold">$ whoami</text>
+<text x="36" y="122" fill="#102749" font-size="53" font-weight="bold" letter-spacing="-2">Hi, I’m <tspan fill="#165ba8">Rudy.</tspan></text>
+<text x="39" y="161" font-size="23" font-weight="bold" fill="#102749">Full-stack developer</text>
+<text x="39" y="189" font-size="18" fill="#355679">I build browser tools and Discord bots.</text>
+<circle cx="45" cy="224" r="5" fill="#09825d"/>
+<text x="60" y="229" font-size="14" class="mono" fill="#355679">Open to work</text>
+<rect x="458" y="44" width="350" height="194" rx="12" fill="#06192d" opacity=".16"/>
+<g clip-path="url(#window)">
+<path fill="url(#sky)" d="M452 37h350v194H452z"/>
+<path fill="#0a1b34" d="M452 37h350v32H452z"/>
+<circle cx="470" cy="53" r="4" fill="#ff918a"/><circle cx="484" cy="53" r="4" fill="#ffd28d"/><circle cx="498" cy="53" r="4" fill="#69dcbd"/>
+<text x="625" y="57" text-anchor="middle" font-size="12" class="mono" fill="#bedcff">~/ezrudeus</text>
+<circle cx="692" cy="125" r="37" fill="#fff" opacity=".09"/><circle cx="692" cy="125" r="26" fill="#fff5ce"/>
+<path class="stars" fill="#fff" d="M520 90l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM614 111l1 4 4 1-4 1-1 4-1-4-4-1 4-1zM764 84l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM575 83h3v3h-3zM480 122h3v3h-3zM644 91h3v3h-3z"/>
+<path fill="#406db6" d="M452 162l43-32 22 15 46-38 79 61 34-22 24 10 53-40 49 34v82H452z"/>
+<path fill="#d4ebff" d="M530 134l33-27 42 32-28-13-4 6-12-10-10 8-3-5z"/>
+<path fill="#204780" d="M452 145l72 30 48-19 62 32 107-41 61 18v68H452z"/>
+<path fill="#8dceff" d="M568 184h149l-57 10 41 8-55 12 37 17H547l78-23-32-9 53-10Z"/>
+<path fill="#fff6cf" d="M651 186h38v2h-38zM644 191h22v2h-22zM630 197h36v2h-36zM650 202h22v2h-22z"/>
+<g fill="#0b2448"><path d="M452 176l177 49-31 8H452zM802 174l-142 49 30 10h112z"/>
+<use href="#pine" transform="translate(482 105) scale(1.6)"/><use href="#pine" transform="translate(518 142)"/><use href="#pine" transform="translate(547 166) scale(.7)"/><use href="#pine" transform="translate(776 105) scale(1.7)"/><use href="#pine" transform="translate(736 147)"/><use href="#pine" transform="translate(714 166) scale(.7)"/></g></g></svg>
