@@ -38,7 +38,7 @@ const dateFormat=(day,opts)=>new Date(day).toLocaleDateString('en-US',{timeZone:
 const first=new Date(days[0].date).getUTCDay();
 const colors=['#223e60','#285890','#387ccc','#65adfa','#b4deff'];
 const labels=[['Contributions',total],['Active days',active],['Public repos',profile.public_repos],['Public commits',results.total_count]];
-let svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 268" width="840" role="img" aria-label="GitHub activity"><rect width="840" height="268" rx="16" fill="#10243e"/><g font-family="monospace" fill="#bbd3ed" font-size="14">\n';
+let svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 268" width="100%" xmlns:xlink="http://www.w3.org/1999/xlink" role="group" aria-label="GitHub activity"><rect width="840" height="268" rx="16" fill="#10243e"/><g font-family="monospace" fill="#bbd3ed" font-size="14">\n';
 // Keep the route inside the seven calendar rows, even across leap years.
 const lastColumn = Math.floor((days.length + first - 1) / 7);
 const route = [[0,3],[9,3],[9,1],[19,1],[19,5],[32,5],[32,2],[43,2],[43,4],[lastColumn,4]];
@@ -46,7 +46,24 @@ const points = route.map(([col,row]) => [32 + 15*col,126 + 15*row]);
 const frames = points.map(([x,y], i) =>
   `${i*10}% {transform:translate(${x}px,${y}px)}`).join('\n');
 svg += `<style>
-.runner,.spark { display:none }
+.runner,.spark { display:none; pointer-events:none }
+.day { cursor:crosshair; outline:none }
+.detail { display:none; pointer-events:none }
+.day:is(:hover,:focus-visible) .detail { display:inline }
+.day:is(:hover,:focus-visible) .tile { stroke:#fff; stroke-width:2; fill:#268779 }
+svg:has(.day:is(:hover,:focus-visible)) :is(.runner,.spark,.hint) { visibility:hidden }
+@media (hover:none) {
+  .day:focus .detail { display:inline }
+  svg:has(.day:focus) :is(.runner,.spark,.hint) { visibility:hidden }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .fly { animation: bob 1.8s ease-in-out infinite alternate }
+  .eyes { animation: blink 4s infinite }
+  .jet { animation: thrust .45s ease-in-out infinite alternate }
+  @keyframes bob { to { transform:translateY(-2px) } }
+  @keyframes blink { 0%,45%,51%,100% {transform:scaleY(1)} 48% {transform:scaleY(.12)} }
+  @keyframes thrust { to { opacity:.45; transform:translateX(-3px) } }
+}
 @media (prefers-reduced-motion:no-preference) {
   .runner { display:inline; animation: run 14s linear infinite, fade 14s linear infinite }
   .spark { display:inline; opacity:0; animation: pop 14s ease-out infinite }
@@ -66,27 +83,40 @@ labels.forEach(([title,value],i)=>{
   text(26+205*i,36,title);
   text(26+205*i,71,value,'class="number" style="animation-delay:'+i*100+'ms" fill="'+ink+'" font-size="28" font-weight="bold"');
 });
+svg += `<defs>
+<g id="bot" class="fly">
+  <circle r="16" fill="#6eeed5" opacity=".13"/>
+  <path class="jet" d="M-12-2h-6m7 4h-4" stroke="#82fff1" stroke-width="2" stroke-linecap="round"/>
+  <path d="M0-6v-5" stroke="#b0f8ff" stroke-width="2"/>
+  <circle cy="-11" r="2.2" fill="#ffcc6e"/>
+  <rect x="-10" y="-7" width="20" height="15" rx="5" fill="#80ffdf" stroke="#06192e" stroke-width="2"/>
+  <rect x="-6" y="-4" width="14" height="9" rx="3" fill="#0a2442"/>
+  <path class="eyes" d="M-1-1v3m5-3v3" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M-6 9h3m5 0h3" stroke="#7cebd3" stroke-width="2" stroke-linecap="round"/>
+</g></defs>`;
 let last=-90, cells='';
 days.forEach(({date,contributionCount:n},i)=>{
   const x=26+Math.floor((i+first)/7)*15;
   const y=120+((i+first)%7)*15;
   if(date.endsWith('-01')&&x-last>=49&&x<797){text(x,108,dateFormat(date,{month:'short'}));last=x}
-  cells+='<rect x="'+x+'" y="'+y+'" width="12" height="12" rx="3" fill="'+colors[n===0?0:n<=2?1:n<=5?2:n<=10?3:4]+'"/>\n';
+  const label = dateFormat(date,{month:'short',day:'numeric',year:'numeric'})+
+    ' · '+n+' contribution'+(n===1?'':'s');
+  const color = colors[n===0?0:n<=2?1:n<=5?2:n<=10?3:4];
+  cells += `<g class="day" tabindex="0" aria-label="${label}">
+<rect x="${x-1}" y="${y-1}" width="15" height="15" fill="transparent"/>
+<rect class="tile" x="${x}" y="${y}" width="12" height="12" rx="3" fill="${color}"/>
+<g class="detail"><text x="26" y="249" fill="#80ffdf">${label}</text>
+<use xlink:href="#bot" x="${x+5}" y="${y-13}"/></g></g>
+`;
 });
 svg += cells;
 for (const i of [1,3,5,7,9]) {
   const [x,y] = points[i];
   svg += `<g transform="translate(${x} ${y})"><path class="spark" style="animation-delay:${i*1.4}s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g>`;
 }
-svg += `<g class="runner" shape-rendering="crispEdges">
-<path fill="#08192c" d="M-9-8h7v-4h4v4h7V6H5v4H1V6h-3v4h-5V6h-2Z"/>
-<path fill="#7cebd3" d="M-7-6H7V4H-7Z"/>
-<path fill="#10243e" d="M-4-4H7v6H-4z"/>
-<path fill="#fff" d="M-2-3h2v3h-2zm5 0h2v3H3z"/>
-<path fill="#ffcf71" d="M-2-13h4v4h-4zM-13-2h4v4h-4z"/>
-</g>`;
-
-text(26,249,'Last 12 months');
+svg += `<g class="runner"><use xlink:href="#bot"/></g>`;
+text(26,249,'Last 12 months','class="hint"');
+text(290,249,'Explore daily activity ↗','class="hint" fill="#7cebd3"');
 text(638,249,'Less');
 colors.forEach((color,i)=>{svg+='<rect x="'+(681+i*15)+'" y="238" width="12" height="12" rx="3" fill="'+color+'"/>'});
 text(764,249,'More');
@@ -160,7 +190,7 @@ const markers = /<!-- activity -->[\s\S]*?<!-- \/activity -->/;
 if (!markers.test(readme)) throw Error('Missing activity markers');
 const block = [
   '<!-- activity -->',
-  `![${total} contributions across ${active} active days in the past year](./activity.svg?v=${hash(svg)})`,
+  `[![${total} contributions across ${active} active days in the past year](./activity.svg?v=${hash(svg)})](https://raw.githubusercontent.com/EzRudeus/EzRudeus/main/activity.svg "Open the graph to explore daily contributions")`,
   await group('project','Latest projects',projects,'#7ce1cf'),
   await group('pr','Latest pull requests',requests,'#91ccff'),
   await group('commit','Latest commits',commits,'#ffcf91'),
