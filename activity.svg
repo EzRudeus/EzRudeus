@@ -22,7 +22,7 @@
   @keyframes pulse { 0%,100% {opacity:.4} 50% {opacity:1} }
 }
 </style><rect class="pulse" style="animation-delay:-0s" x="26" y="82" width="58" height="3" rx="1.5" fill="#91ccff"/><text x="26" y="36" >Contributions</text>
-<text x="26" y="71" class="number" style="animation-delay:0ms" fill="#91ccff" font-size="28" font-weight="bold">514</text>
+<text x="26" y="71" class="number" style="animation-delay:0ms" fill="#91ccff" font-size="28" font-weight="bold">515</text>
 <rect class="pulse" style="animation-delay:-1s" x="231" y="82" width="58" height="3" rx="1.5" fill="#7ce1cf"/><text x="231" y="36" >Active days</text>
 <text x="231" y="71" class="number" style="animation-delay:100ms" fill="#7ce1cf" font-size="28" font-weight="bold">16</text>
 <rect class="pulse" style="animation-delay:-2s" x="436" y="82" width="58" height="3" rx="1.5" fill="#cbb1ff"/><text x="436" y="36" >Public repos</text>
