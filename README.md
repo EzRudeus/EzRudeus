@@ -23,7 +23,7 @@ I’m turning a phone into a second camera for a desktop. Scan a QR code, check 
 ## GitHub at a glance
 
 <!-- activity -->
-![613 contributions across 17 active days in the past year](./activity.svg?v=47491e52df42)
+![514 contributions across 16 active days in the past year](./activity.svg?v=7956b256fa06)
 
 ### Latest projects
 

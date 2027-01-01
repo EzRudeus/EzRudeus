@@ -22,9 +22,9 @@
   @keyframes pulse { 0%,100% {opacity:.4} 50% {opacity:1} }
 }
 </style><rect class="pulse" style="animation-delay:-0s" x="26" y="82" width="58" height="3" rx="1.5" fill="#91ccff"/><text x="26" y="36" >Contributions</text>
-<text x="26" y="71" class="number" style="animation-delay:0ms" fill="#91ccff" font-size="28" font-weight="bold">613</text>
+<text x="26" y="71" class="number" style="animation-delay:0ms" fill="#91ccff" font-size="28" font-weight="bold">514</text>
 <rect class="pulse" style="animation-delay:-1s" x="231" y="82" width="58" height="3" rx="1.5" fill="#7ce1cf"/><text x="231" y="36" >Active days</text>
-<text x="231" y="71" class="number" style="animation-delay:100ms" fill="#7ce1cf" font-size="28" font-weight="bold">17</text>
+<text x="231" y="71" class="number" style="animation-delay:100ms" fill="#7ce1cf" font-size="28" font-weight="bold">16</text>
 <rect class="pulse" style="animation-delay:-2s" x="436" y="82" width="58" height="3" rx="1.5" fill="#cbb1ff"/><text x="436" y="36" >Public repos</text>
 <text x="436" y="71" class="number" style="animation-delay:200ms" fill="#cbb1ff" font-size="28" font-weight="bold">25</text>
 <rect class="pulse" style="animation-delay:-3s" x="641" y="82" width="58" height="3" rx="1.5" fill="#ffcf91"/><text x="641" y="36" >Public commits</text>
@@ -411,7 +411,6 @@
 <rect x="806" y="165" width="12" height="12" rx="3" fill="#b4deff"/>
 <rect x="806" y="180" width="12" height="12" rx="3" fill="#b4deff"/>
 <rect x="806" y="195" width="12" height="12" rx="3" fill="#b4deff"/>
-<rect x="806" y="210" width="12" height="12" rx="3" fill="#b4deff"/>
 <g transform="translate(167 171)"><path class="spark" style="animation-delay:1.4s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g transform="translate(317 141)"><path class="spark" style="animation-delay:4.199999999999999s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g transform="translate(512 201)"><path class="spark" style="animation-delay:7s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g transform="translate(677 156)"><path class="spark" style="animation-delay:9.799999999999999s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g transform="translate(812 186)"><path class="spark" style="animation-delay:12.6s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g class="runner" shape-rendering="crispEdges">
 <path fill="#08192c" d="M-9-8h7v-4h4v4h7V6H5v4H1V6h-3v4h-5V6h-2Z"/>
 <path fill="#7cebd3" d="M-7-6H7V4H-7Z"/>
