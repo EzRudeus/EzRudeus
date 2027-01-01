@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 268" width="840" role="img" aria-label="GitHub activity"><rect width="840" height="268" rx="16" fill="#10243e"/><g font-family="monospace" fill="#bbd3ed" font-size="14">
 <text x="26" y="36" >Contributions</text>
-<text x="26" y="71" fill="#91ccff" font-size="28" font-weight="bold">611</text>
+<text x="26" y="71" fill="#91ccff" font-size="28" font-weight="bold">512</text>
 <text x="231" y="36" >Active days</text>
-<text x="231" y="71" fill="#91ccff" font-size="28" font-weight="bold">17</text>
+<text x="231" y="71" fill="#91ccff" font-size="28" font-weight="bold">16</text>
 <text x="436" y="36" >Public repos</text>
 <text x="436" y="71" fill="#91ccff" font-size="28" font-weight="bold">25</text>
 <text x="641" y="36" >Public commits</text>
@@ -389,7 +389,6 @@
 <rect x="806" y="165" width="12" height="12" rx="3" fill="#b4deff"/>
 <rect x="806" y="180" width="12" height="12" rx="3" fill="#b4deff"/>
 <rect x="806" y="195" width="12" height="12" rx="3" fill="#b4deff"/>
-<rect x="806" y="210" width="12" height="12" rx="3" fill="#b4deff"/>
 <text x="26" y="249" >Last 12 months</text>
 <text x="638" y="249" >Less</text>
 <rect x="681" y="238" width="12" height="12" rx="3" fill="#223e60"/><rect x="696" y="238" width="12" height="12" rx="3" fill="#285890"/><rect x="711" y="238" width="12" height="12" rx="3" fill="#387ccc"/><rect x="726" y="238" width="12" height="12" rx="3" fill="#65adfa"/><rect x="741" y="238" width="12" height="12" rx="3" fill="#b4deff"/><text x="764" y="249" >More</text>

@@ -23,7 +23,7 @@ I’m turning a phone into a second camera for a desktop. Scan a QR code, check 
 ## GitHub at a glance
 
 <!-- activity -->
-![611 contributions across 17 active days in the past year](./activity.svg)
+![512 contributions across 16 active days in the past year](./activity.svg)
 <!-- /activity -->
 
 [Recent pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3AEzRudeus+sort%3Aupdated-desc)　·　[Browse repositories ↗](https://github.com/EzRudeus?tab=repositories)
