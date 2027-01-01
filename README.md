@@ -18,7 +18,7 @@
 ## GitHub at a glance
 
 <!-- activity -->
-[![516 contributions across 16 active days in the past year](./activity.svg?v=ce4e4ccd7944)](https://raw.githubusercontent.com/EzRudeus/EzRudeus/main/activity.svg "Open the graph to explore daily contributions")
+[![616 contributions across 17 active days in the past year](./activity.svg?v=87ae036458ca)](https://raw.githubusercontent.com/EzRudeus/EzRudeus/main/activity.svg "Open the graph to explore daily contributions")
 
 ### Latest projects
 

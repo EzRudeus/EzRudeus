@@ -57,6 +57,13 @@ svg:has(.day:is(:hover,:focus-visible)) :is(.runner,.spark,.hint) { visibility:h
   svg:has(.day:focus) :is(.runner,.spark,.hint) { visibility:hidden }
 }
 @media (prefers-reduced-motion:no-preference) {
+  .week { animation: wave 7s ease-in-out infinite }
+  svg:has(.day:is(:hover,:focus-visible)) .week { animation-play-state:paused }
+  @media (hover:none) { svg:has(.day:focus) .week { animation-play-state:paused } }
+  @keyframes wave {
+    0%,16%,100% { transform:translateY(0) }
+    8% { transform:translateY(-4px); filter:brightness(1.55) }
+  }
   .fly { animation: bob 1.8s ease-in-out infinite alternate }
   .eyes { animation: blink 4s infinite }
   .jet { animation: thrust .45s ease-in-out infinite alternate }
@@ -102,6 +109,10 @@ days.forEach(({date,contributionCount:n},i)=>{
   const label = dateFormat(date,{month:'short',day:'numeric',year:'numeric'})+
     ' · '+n+' contribution'+(n===1?'':'s');
   const color = colors[n===0?0:n<=2?1:n<=5?2:n<=10?3:4];
+  if (i === 0 || (i + first) % 7 === 0) {
+    if (i) cells += '</g>';
+    cells += `<g class="week" style="animation-delay:${Math.floor((i + first) / 7) * 85}ms">`;
+  }
   cells += `<g class="day" tabindex="0" aria-label="${label}">
 <rect x="${x-1}" y="${y-1}" width="15" height="15" fill="transparent"/>
 <rect class="tile" x="${x}" y="${y}" width="12" height="12" rx="3" fill="${color}"/>
@@ -109,7 +120,7 @@ days.forEach(({date,contributionCount:n},i)=>{
 <use xlink:href="#bot" x="${x+5}" y="${y-13}"/></g></g>
 `;
 });
-svg += cells;
+svg += cells + '</g>';
 for (const i of [1,3,5,7,9]) {
   const [x,y] = points[i];
   svg += `<g transform="translate(${x} ${y})"><path class="spark" style="animation-delay:${i*1.4}s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g>`;
