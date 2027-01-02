@@ -18,14 +18,14 @@
 ## GitHub at a glance
 
 <!-- activity -->
-[![622 contributions across 17 active days in the past year](./activity.svg?v=1653d82c3112)](https://raw.githubusercontent.com/EzRudeus/EzRudeus/main/activity.svg "Open the graph to explore daily contributions")
+[![644 contributions across 17 active days in the past year](./activity.svg?v=fa01b07f71dc)](https://raw.githubusercontent.com/EzRudeus/EzRudeus/main/activity.svg "Open the graph to explore daily contributions")
 
 ### Latest projects
 
 <p align="center">
-<a href="https://github.com/EzRudeus/Mediway"><img width="32%" src="./cards/project-0.svg?v=badbe979ecd3" alt="Mediway · EzRudeus/Mediway · Pushed · Jan 2, 2027"></a>
-<a href="https://github.com/EzRudeus/xvo-cam"><img width="32%" src="./cards/project-1.svg?v=90a3b4c227af" alt="xvo-cam · Pair a phone camera with your desktop over WebRTC. · Pushed · Jan 2, 2027"></a>
-<a href="https://github.com/EzRudeus/xvo-kit"><img width="32%" src="./cards/project-2.svg?v=55ba5598d0e4" alt="xvo-kit · Edit photos, PDFs and spreadsheets in your browser. · Pushed · Dec 30, 2026"></a>
+<a href="https://github.com/EzRudeus/frenzy-store"><img width="32%" src="./cards/project-0.svg?v=6bd026e137e5" alt="frenzy-store · a store · Pushed · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/Mediway"><img width="32%" src="./cards/project-1.svg?v=222091e7ae9b" alt="Mediway · EzRudeus/Mediway · Pushed · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/xvo-cam"><img width="32%" src="./cards/project-2.svg?v=11ef8f91ca0d" alt="xvo-cam · Pair a phone camera with your desktop over WebRTC. · Pushed · Jan 2, 2027"></a>
 </p>
 
 
@@ -41,9 +41,9 @@
 ### Latest commits
 
 <p align="center">
-<a href="https://github.com/EzRudeus/xvo-cam/commit/b4e9ee0ad0404aac960a07f2fd202e37bb56b533"><img width="32%" src="./cards/commit-0.svg?v=839b0fb0d5cc" alt="xvo-cam · Break slow-frame streaks at recovery and missing samples (#101) · b4e9ee0 · Jan 1, 2027"></a>
-<a href="https://github.com/EzRudeus/xvo-cam/commit/93e71182bf09886c882935395e5b3e7bec59152d"><img width="32%" src="./cards/commit-1.svg?v=f22a8af9011f" alt="xvo-cam · Avoid flips for diagonal or missing motion readings (#100) · 93e7118 · Jan 1, 2027"></a>
-<a href="https://github.com/EzRudeus/xvo-cam/commit/79c8f014ed4ee3b6740d5a5dc565c0ece0ae3f93"><img width="32%" src="./cards/commit-2.svg?v=05a3fde1354a" alt="xvo-cam · Keep square and uninitialized previews upright (#99) · 79c8f01 · Jan 1, 2027"></a>
+<a href="https://github.com/EzRudeus/frenzy-store/commit/f055a3acad52aca904f574c21e4f5121c13b96e3"><img width="32%" src="./cards/commit-0.svg?v=d4013ac05d71" alt="frenzy-store · Initial commit · f055a3a · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/Mediway/commit/63603e8735a2d5b76e8397ece52919e26a62b135"><img width="32%" src="./cards/commit-1.svg?v=01375fc18591" alt="Mediway · Merge pull request #7 from EzRudeus/fix/sitemap-base-slashes · 63603e8 · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/Mediway/commit/1d799509c346b0dbba6d45e9e21d9e3ce66e61b1"><img width="32%" src="./cards/commit-2.svg?v=d70ca4563d45" alt="Mediway · Merge pull request #6 from EzRudeus/fix/city-spacing · 1d79950 · Jan 2, 2027"></a>
 </p>
 
 <!-- /activity -->
