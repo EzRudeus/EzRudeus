@@ -18,14 +18,14 @@
 ## GitHub at a glance
 
 <!-- activity -->
-[![517 contributions across 16 active days in the past year](./activity.svg?v=f2537384967c)](https://raw.githubusercontent.com/EzRudeus/EzRudeus/main/activity.svg "Open the graph to explore daily contributions")
+[![622 contributions across 17 active days in the past year](./activity.svg?v=1653d82c3112)](https://raw.githubusercontent.com/EzRudeus/EzRudeus/main/activity.svg "Open the graph to explore daily contributions")
 
 ### Latest projects
 
 <p align="center">
-<a href="https://github.com/EzRudeus/xvo-cam"><img width="32%" src="./cards/project-0.svg?v=ab69941df2ed" alt="xvo-cam · Pair a phone camera with your desktop over WebRTC. · Pushed · Jan 1, 2027"></a>
-<a href="https://github.com/EzRudeus/xvo-kit"><img width="32%" src="./cards/project-1.svg?v=faaf3c2d68ec" alt="xvo-kit · Edit photos, PDFs and spreadsheets in your browser. · Pushed · Dec 30, 2026"></a>
-<a href="https://github.com/EzRudeus/how"><img width="32%" src="./cards/project-2.svg?v=87185e4115ec" alt="how · Reusable prompts and checklists for code review. · Pushed · Dec 30, 2026"></a>
+<a href="https://github.com/EzRudeus/Mediway"><img width="32%" src="./cards/project-0.svg?v=badbe979ecd3" alt="Mediway · EzRudeus/Mediway · Pushed · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/xvo-cam"><img width="32%" src="./cards/project-1.svg?v=90a3b4c227af" alt="xvo-cam · Pair a phone camera with your desktop over WebRTC. · Pushed · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/xvo-kit"><img width="32%" src="./cards/project-2.svg?v=55ba5598d0e4" alt="xvo-kit · Edit photos, PDFs and spreadsheets in your browser. · Pushed · Dec 30, 2026"></a>
 </p>
 
 
