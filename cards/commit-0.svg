@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="270" height="164" viewBox="0 0 270 164">
-<title>frenzy-store · Initial commit · f055a3a · Jan 2, 2027</title>
+<title>xvo-kit · Merge pull request #16 from EzRudeus/ui/desk-and-notices · d64e481 · Jan 2, 2027</title>
 <style>
 @media (prefers-reduced-motion:no-preference) {
   .track { animation: sweep 7s ease-in-out 0s infinite; }
@@ -11,10 +11,11 @@
 <rect width="270" height="164" rx="14" fill="#10243e"/>
 <g class="symbol"><path transform="translate(13 12) scale(.84)" d="M2 12h5m10 0h5M7 12a5 5 0 1 0 10 0a5 5 0 1 0-10 0" stroke="#ffcf91" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
 <g font-family="monospace" font-size="12" fill="#bbd3ed">
-<text x="40" y="26" fill="#ffcf91" font-weight="bold">frenzy-store</text>
-<text x="15" y="57" fill="#f2f7ff" font-size="14">Initial commit</text>
+<text x="40" y="26" fill="#ffcf91" font-weight="bold">xvo-kit</text>
+<text x="15" y="57" fill="#f2f7ff" font-size="14">Merge pull request #16 from</text>
+<text x="15" y="78" fill="#f2f7ff" font-size="14">EzRudeus/ui/desk-and-notices</text>
 <path d="M15 118h240" stroke="#2c4665"/>
 <path class="track" d="M15 118h37" stroke="#ffcf91" stroke-width="2" stroke-linecap="round"/>
-<text x="15" y="145" fill="#ffcf91">f055a3a</text>
+<text x="15" y="145" fill="#ffcf91">d64e481</text>
 <text x="255" y="145" text-anchor="end">Jan 2, 2027</text>
 </g></svg>

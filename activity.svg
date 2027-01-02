@@ -46,13 +46,13 @@ svg:has(.day:is(:hover,:focus-visible)) :is(.runner,.spark,.hint) { visibility:h
   @keyframes pulse { 0%,100% {opacity:.4} 50% {opacity:1} }
 }
 </style><rect class="pulse" style="animation-delay:-0s" x="26" y="82" width="58" height="3" rx="1.5" fill="#91ccff"/><text x="26" y="36" >Contributions</text>
-<text x="26" y="71" class="number" style="animation-delay:0ms" fill="#91ccff" font-size="28" font-weight="bold">644</text>
+<text x="26" y="71" class="number" style="animation-delay:0ms" fill="#91ccff" font-size="28" font-weight="bold">647</text>
 <rect class="pulse" style="animation-delay:-1s" x="231" y="82" width="58" height="3" rx="1.5" fill="#7ce1cf"/><text x="231" y="36" >Active days</text>
 <text x="231" y="71" class="number" style="animation-delay:100ms" fill="#7ce1cf" font-size="28" font-weight="bold">17</text>
 <rect class="pulse" style="animation-delay:-2s" x="436" y="82" width="58" height="3" rx="1.5" fill="#cbb1ff"/><text x="436" y="36" >Public repos</text>
-<text x="436" y="71" class="number" style="animation-delay:200ms" fill="#cbb1ff" font-size="28" font-weight="bold">27</text>
+<text x="436" y="71" class="number" style="animation-delay:200ms" fill="#cbb1ff" font-size="28" font-weight="bold">26</text>
 <rect class="pulse" style="animation-delay:-3s" x="641" y="82" width="58" height="3" rx="1.5" fill="#ffcf91"/><text x="641" y="36" >Public commits</text>
-<text x="641" y="71" class="number" style="animation-delay:300ms" fill="#ffcf91" font-size="28" font-weight="bold">202</text>
+<text x="641" y="71" class="number" style="animation-delay:300ms" fill="#ffcf91" font-size="28" font-weight="bold">199</text>
 <defs>
 <g id="bot" class="fly">
   <circle r="16" fill="#6eeed5" opacity=".13"/>
@@ -1925,10 +1925,10 @@ svg:has(.day:is(:hover,:focus-visible)) :is(.runner,.spark,.hint) { visibility:h
 <rect class="tile" x="806" y="195" width="12" height="12" rx="3" fill="#b4deff"/>
 <g class="detail"><text x="26" y="249" fill="#80ffdf">Jan 1, 2027 · 224 contributions</text>
 <use xlink:href="#bot" x="811" y="182"/></g></g>
-<g class="day" tabindex="0" aria-label="Jan 2, 2027 · 126 contributions">
+<g class="day" tabindex="0" aria-label="Jan 2, 2027 · 129 contributions">
 <rect x="805" y="209" width="15" height="15" fill="transparent"/>
 <rect class="tile" x="806" y="210" width="12" height="12" rx="3" fill="#b4deff"/>
-<g class="detail"><text x="26" y="249" fill="#80ffdf">Jan 2, 2027 · 126 contributions</text>
+<g class="detail"><text x="26" y="249" fill="#80ffdf">Jan 2, 2027 · 129 contributions</text>
 <use xlink:href="#bot" x="811" y="197"/></g></g>
 </g><g transform="translate(167 171)"><path class="spark" style="animation-delay:1.4s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g transform="translate(317 141)"><path class="spark" style="animation-delay:4.199999999999999s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g transform="translate(512 201)"><path class="spark" style="animation-delay:7s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g transform="translate(677 156)"><path class="spark" style="animation-delay:9.799999999999999s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g transform="translate(812 186)"><path class="spark" style="animation-delay:12.6s" stroke="#ffda88" stroke-width="3" d="M0-8v-9M0 8v9M8 0h9M-8 0h-9M6 6l5 5M-6-6l-5-5M6-6l5-5M-6 6l-5 5"/></g><g class="runner"><use xlink:href="#bot"/></g><text x="26" y="249" class="hint">Last 12 months</text>
 <text x="290" y="249" class="hint" fill="#7cebd3">Explore daily activity ↗</text>

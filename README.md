@@ -18,13 +18,13 @@
 ## GitHub at a glance
 
 <!-- activity -->
-[![644 contributions across 17 active days in the past year](./activity.svg?v=fa01b07f71dc)](https://raw.githubusercontent.com/EzRudeus/EzRudeus/main/activity.svg "Open the graph to explore daily contributions")
+[![647 contributions across 17 active days in the past year](./activity.svg?v=bb998b3fa968)](https://raw.githubusercontent.com/EzRudeus/EzRudeus/main/activity.svg "Open the graph to explore daily contributions")
 
 ### Latest projects
 
 <p align="center">
-<a href="https://github.com/EzRudeus/frenzy-store"><img width="32%" src="./cards/project-0.svg?v=6bd026e137e5" alt="frenzy-store · a store · Pushed · Jan 2, 2027"></a>
-<a href="https://github.com/EzRudeus/Mediway"><img width="32%" src="./cards/project-1.svg?v=222091e7ae9b" alt="Mediway · EzRudeus/Mediway · Pushed · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/xvo-kit"><img width="32%" src="./cards/project-0.svg?v=92ef37d71932" alt="xvo-kit · Edit photos, PDFs and spreadsheets in your browser. · Pushed · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/frenzy-store"><img width="32%" src="./cards/project-1.svg?v=0745fe24a7c1" alt="frenzy-store · a store · Pushed · Jan 2, 2027"></a>
 <a href="https://github.com/EzRudeus/xvo-cam"><img width="32%" src="./cards/project-2.svg?v=11ef8f91ca0d" alt="xvo-cam · Pair a phone camera with your desktop over WebRTC. · Pushed · Jan 2, 2027"></a>
 </p>
 
@@ -41,9 +41,9 @@
 ### Latest commits
 
 <p align="center">
-<a href="https://github.com/EzRudeus/frenzy-store/commit/f055a3acad52aca904f574c21e4f5121c13b96e3"><img width="32%" src="./cards/commit-0.svg?v=d4013ac05d71" alt="frenzy-store · Initial commit · f055a3a · Jan 2, 2027"></a>
-<a href="https://github.com/EzRudeus/Mediway/commit/63603e8735a2d5b76e8397ece52919e26a62b135"><img width="32%" src="./cards/commit-1.svg?v=01375fc18591" alt="Mediway · Merge pull request #7 from EzRudeus/fix/sitemap-base-slashes · 63603e8 · Jan 2, 2027"></a>
-<a href="https://github.com/EzRudeus/Mediway/commit/1d799509c346b0dbba6d45e9e21d9e3ce66e61b1"><img width="32%" src="./cards/commit-2.svg?v=d70ca4563d45" alt="Mediway · Merge pull request #6 from EzRudeus/fix/city-spacing · 1d79950 · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/d64e481256495de8899f17baa7669754b8b44539"><img width="32%" src="./cards/commit-0.svg?v=0c59dbc8b9b5" alt="xvo-kit · Merge pull request #16 from EzRudeus/ui/desk-and-notices · d64e481 · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/473dacd70d65e3a43a142e227dd108e87134aa9a"><img width="32%" src="./cards/commit-1.svg?v=62974a4b9e6b" alt="xvo-kit · Unify XVOKIT sliders, button variants and typography across tools · 473dacd · Jan 2, 2027"></a>
+<a href="https://github.com/EzRudeus/xvo-kit/commit/9fb8341ffd481d8e4a657a79d6d0636dab39a6c5"><img width="32%" src="./cards/commit-2.svg?v=739159617035" alt="xvo-kit · Apply warm light theme and integrate Devault controls across XVOKIT · 9fb8341 · Jan 2, 2027"></a>
 </p>
 
 <!-- /activity -->
